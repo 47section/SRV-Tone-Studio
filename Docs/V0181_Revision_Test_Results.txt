@@ -1,0 +1,41 @@
+112 Couldn't Stand - Live Stack / Modern variant 0 level change -0.118038 dB; peak 0.559272 high input 0.562503
+112 Couldn't Stand - Live Stack / Modern variant 1 level change 0.117363 dB; peak 0.544199 high input 0.542002
+113 Montreux - Raw Blues / Modern variant 0 level change -0.301852 dB; peak 0.685588 high input 0.723001
+113 Montreux - Raw Blues / Modern variant 1 level change 0.286352 dB; peak 0.640911 high input 0.669785
+114 El Mocambo - Hot Combo / Modern variant 0 level change -0.0717886 dB; peak 0.665531 high input 0.669974
+114 El Mocambo - Hot Combo / Modern variant 1 level change -0.0117415 dB; peak 0.621263 high input 0.628709
+115 1990 - Tweed Stack / Modern variant 0 level change -0.0368112 dB; peak 0.731433 high input 0.791174
+115 1990 - Tweed Stack / Modern variant 1 level change 0.0836239 dB; peak 0.704829 high input 0.791558
+116 Raw Blues Fuzz / Modern variant 0 level change 2.45327e-05 dB; peak 0.793753 high input 0.848925
+116 Raw Blues Fuzz / Modern variant 1 level change -0.00135715 dB; peak 0.751033 high input 0.826884
+117 Glass Clean - High Headroom / Modern variant 0 level change 0.0366695 dB; peak 0.16631 high input 0.440706
+117 Glass Clean - High Headroom / Modern variant 1 level change 0.00505967 dB; peak 0.214394 high input 0.525214
+118 Cold Shot - Vibratone Crossover variant 0 level change -0.0706509 dB; peak 0.3557 high input 0.472732
+118 Cold Shot - Vibratone Crossover variant 1 level change 0.155697 dB; peak 0.391342 high input 0.497582
+119 Cold Shot - Dedicated Rotary Driver variant 0 level change 0.00702385 dB; peak 0.232382 high input 0.319051
+119 Cold Shot - Dedicated Rotary Driver variant 1 level change -0.0961308 dB; peak 0.212996 high input 0.292201
+120 Late 80s - Major / Steel / Rotary variant 0 level change 0.0119198 dB; peak 0.174244 high input 0.28768
+120 Late 80s - Major / Steel / Rotary variant 1 level change -0.0874424 dB; peak 0.189311 high input 0.267561
+121 AB763 - Cold Shot Crossover variant 0 level change -0.156363 dB; peak 0.472513 high input 0.603024
+121 AB763 - Cold Shot Crossover variant 1 level change 0.196556 dB; peak 0.580369 high input 0.637798
+122 Couldn't Stand the Weather / Rotary variant 0 level change -0.139231 dB; peak 0.403884 high input 0.512522
+122 Couldn't Stand the Weather / Rotary variant 1 level change 0.21021 dB; peak 0.443044 high input 0.519348
+123 Cold Shot / Vibratone variant 0 level change -0.318978 dB; peak 0.25752 high input 0.313573
+123 Cold Shot / Vibratone variant 1 level change 0.340964 dB; peak 0.288858 high input 0.337281
+124 Tin Pan Alley / Low Rotor variant 0 level change -0.111826 dB; peak 0.336014 high input 0.495718
+124 Tin Pan Alley / Low Rotor variant 1 level change 0.0800451 dB; peak 0.355603 high input 0.459861
+125 Look at Little Sister / Rhythm variant 0 level change -0.132507 dB; peak 0.439642 high input 0.549358
+125 Look at Little Sister / Rhythm variant 1 level change 0.0692337 dB; peak 0.462184 high input 0.541492
+126 1967 - Tales of Brave Ulysses (Clyde McCoy) variant 0 level change 0.397923 dB; peak 0.229945 high input 0.477406
+126 1967 - Tales of Brave Ulysses (Clyde McCoy) variant 1 level change -0.472665 dB; peak 0.280969 high input 0.584212
+127 1969 - Badge (live-style Leslie) variant 0 level change 0.752905 dB; peak 0.151153 high input 0.270013
+127 1969 - Badge (live-style Leslie) variant 1 level change -0.657269 dB; peak 0.148042 high input 0.256512
+128 1969 - Presence of the Lord (Dual Showman) variant 0 level change 0.855477 dB; peak 0.17577 high input 0.533082
+128 1969 - Presence of the Lord (Dual Showman) variant 1 level change -0.948229 dB; peak 0.185835 high input 0.576025
+129 1970 - Layla (Champ 5F1) variant 0 level change -0.0829835 dB; peak 0.379876 high input 0.416576
+129 1970 - Layla (Champ 5F1) variant 1 level change 0.118128 dB; peak 0.367386 high input 0.398062
+130 1970 - Bell Bottom Blues (Blackface Champ) variant 0 level change 1.16842 dB; peak 0.276207 high input 0.751231
+130 1970 - Bell Bottom Blues (Blackface Champ) variant 1 level change -1.17364 dB; peak 0.248601 high input 0.704739
+131 1970 - Why Does Love Got to Be So Sad (Champ 5F1) variant 0 level change -0.162575 dB; peak 0.387734 high input 0.414685
+131 1970 - Why Does Love Got to Be So Sad (Champ 5F1) variant 1 level change 0.0791868 dB; peak 0.371102 high input 0.395423
+132 unique program IDs, 73 primary (51 SRV/22 Clapton), 59 archived; 20 revisions calibrated, no song deletions, seven distinct panel mappings.

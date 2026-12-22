@@ -1,0 +1,98 @@
+SRV Tone Studio v0.13.1 - portable validation
+16 C++17 test suites, g++ -O2, assertions enabled; aggregate result:
+6 mapped images and all source crops, 224 cabinet/IR/NAM states, and 1066 cabinet layout sizes passed.
+All ten model mappings, eight photo sources, native/virtual parameter partition and 10660 amp layout cases passed.
+Unique parameter IDs: 669; 43 legacy + 6 circuit presets + 26 researched
+Tone stack, bias and diode KCL passed (max residual 9.76482e-12 A)
+Independent switches, TS variants, stacking, order and bypass smoothing passed
+Circuit presets: 48 mono/stereo sample-rate cases; peak 0.565608
+External amp/cab hook and captured-cab double-filter avoidance passed
+Oversampling: FIR latency 16 samples; impulse sum 1
+Preset sweep: 320 cases, RMS 0.0427755 .. 0.37837, max peak 0.928605
+Block-size invariance: passed
+Silence, malformed input, extreme automation and feedback decay: passed
+All DSP checks passed in 3.21 s
+13858 rack layout cases passed: shared 126x25 power control is contained by the dark faceplate.
+Unique automatable IDs: 239
+Legacy routing equivalence: passed (16 extra fixed samples)
+Parallel sum, mute, solo, polarity, pan, alignment, silence: passed
+Shared pedalboard changes pre-split signal: passed
+Rotary crossover conservation, directional stereo, 40/340 RPM, motor ramps: passed
+Rig sweep: 110 cases; peak 0.419563; four active lanes and variable host blocks passed
+Four-lane extreme automation and malformed input: passed
+All multi-amp DSP checks passed.
+4500 projected mic poses, 27000 relative drag/clamp checks, 64 independent parameter IDs and 1066 editor layouts passed.
+44100 Hz: movable dynamics deltas 0.0591805 / 1.11497
+48000 Hz: movable dynamics deltas 0.0592131 / 1.11296
+96000 Hz: movable dynamics deltas 0.0518859 / 1.07646
+192000 Hz: movable dynamics deltas 0.0496595 / 0.975877
+Legacy explicit rack reorder delta 0.0286578
+All reorder/mask/compatibility checks passed; 73 empty global independent presets, 4 active front chains preserved.
+Stereo trims/master, unchanged stems, mono, standby installation and 2132 mixer layouts passed at 44.1/48/96/192 kHz.
+Classic WaveNet and LSTM analytic diagnostic vectors passed
+IR FFT vs direct convolution max error 1.63913e-07; stereo and resampling passed
+Twin, TS10 distinction and mono DI equivalence passed
+Four circuit lanes: pre-protection peak 19.7214, protected peak 0.9, average block budget 32.8667%
+Seven reverb algorithms, effect switch bypass and retained knob settings passed
+All 26 researched song presets rendered
+Routing: main+stem, own-only, disabled-bus fallback, mute and inactive stem clearing passed
+Cabinet: independent left/right paths; second mic blend affects only selected cabinet; separate IRs passed
+Four lanes, eight independent native/IR cabinet routes and distinct NAM-like amp objects passed
+X/Y/distance, symmetric cone, independent mic 2 and captured IR/full NAM bypass passed
+Distance propagation at 8–192 kHz, block invariance and bounded rapid motion passed
+Detent 1: high at 4k 0.0526039, low at 120 0.0870087
+Detent 2: high at 4k 0.0458305, low at 120 0.0771346
+Detent 3: high at 4k 0.0403088, low at 120 0.0641614
+Detent 4: high at 4k 0.0371498, low at 120 0.0510653
+Detent 5: high at 4k 0.0356815, low at 120 0.0365469
+Detent 6: high at 4k 0.0347932, low at 120 0.0238707
+Detent 7: high at 4k 0.0361012, low at 120 0.0130476
+#002 RMS 0.0707944
+Rock / Jazz delta 0.0222053
+Bright delta 0.0070144
+Deep delta 0.0124139
+Mid accent delta 0.012773
+High filter delta 0.016284
+Low filter delta 0.107072
+Amp drive delta 0.348244
+Master delta 0.133437
+Bass delta 0.0292436
+Middle delta 0.116919
+Treble delta 0.0790294
+Presence delta 0.00112452
+Supply sag delta 0.00034219
+Tube bias delta 0.015378
+Stable at 44100 Hz
+Stable at 48000 Hz
+Stable at 96000 Hz
+Stable at 192000 Hz
+Four #002 lanes 2s audio: 0.464026s, 23.2013% realtime, worst block 2.45107 ms
+#002 independent controls, legacy compatibility, stem isolation, and audio-rate stability passed
+Fuzz/boost reorder delta 2.32311
+Effect order 0 delta 0
+Effect order 1 delta 0.0303593
+Effect order 2 delta 0.108265
+Effect order 3 delta 0.114724
+Effect order 4 delta 0.0728446
+Effect order 5 delta 0.116186
+40320 pedal orders, 6 effect orders, bypass/removal, legacy compatibility, Tone Lane isolation and global routing passed
+RLC transfer checked at 16 rate/frequency points; 3 kHz 1M vs 10k: 1.49491 vs 0.193793
+AB763 refinement delta 0.00757217
+TS variant 0 refined delta 0.136272
+TS variant 1 refined delta 0.137313
+TS variant 2 refined delta 0.133092
+4 refined AB763 + TS, both aux, loading: 2s audio in 0.871605s; worst block 27.1924 ms (Linux only)
+715 unique IDs including 9 v0.10 ordering IDs; drag insertion, loading, two stereo aux returns, send/mute/stem routing, refinement and legacy rack power passed
+Ring and FIR exact samples; 392 configurations x 2 frequencies, max complex response error 9.77953e-10; max topology difference 0.0248577
+RESULT=0
+
+Final v0.13.1 DSP change: targeted new suite rerun passed.
+Factory render final SHA-256 (matches v0.13.0):
+1a1894df070aafb9af148061aabbc1cec1a2dfec12d848a42115838d7b1b3cd8  /tmp/srv0131render.raw
+2523136 /tmp/srv0131render.raw
+
+25 application C++ files: printable ASCII only; routing and rack layout wiring checks passed.
+Shared cabinet artwork, legacy asset retention, masking and mouse wiring checks passed.
+Studio room asset, view, live mic gesture and state-mask wiring checks passed.
+Standby, stereo meter/fader and append-only parameter wiring checks passed.
+Native Windows x64 VST3 build and DAW UI acceptance pending.

@@ -1,0 +1,28 @@
+Detent 1: high at 4k 0.0526039, low at 120 0.0870087
+Detent 2: high at 4k 0.0458305, low at 120 0.0771346
+Detent 3: high at 4k 0.0403088, low at 120 0.0641614
+Detent 4: high at 4k 0.0371498, low at 120 0.0510653
+Detent 5: high at 4k 0.0356815, low at 120 0.0365469
+Detent 6: high at 4k 0.0347932, low at 120 0.0238707
+Detent 7: high at 4k 0.0361012, low at 120 0.0130476
+#002 RMS 0.0707944
+Rock / Jazz delta 0.0222053
+Bright delta 0.0070144
+Deep delta 0.0124139
+Mid accent delta 0.012773
+High filter delta 0.016284
+Low filter delta 0.107072
+Amp drive delta 0.348244
+Master delta 0.133437
+Bass delta 0.0292436
+Middle delta 0.116919
+Treble delta 0.0790294
+Presence delta 0.00112452
+Supply sag delta 0.00034219
+Tube bias delta 0.015378
+Stable at 44100 Hz
+Stable at 48000 Hz
+Stable at 96000 Hz
+Stable at 192000 Hz
+Four #002 lanes 2s audio: 0.568537s, 28.4269% realtime, worst block 8.49641 ms
+#002 independent controls, legacy compatibility, stem isolation, and audio-rate stability passed

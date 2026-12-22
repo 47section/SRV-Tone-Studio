@@ -1,0 +1,498 @@
+v0.21.7 portable verification. 37 CMake portable C++ test programs (g++ C++17 -O2, assertions enabled); 10 Python source/art audits.
+Affected layout tests rerun after the final projector size adjustment. Factory output comparison: 157/157 exact.
+c49a9aea0386758b69fc9f7d279e6935fdaf151fb690cfb87ef18cc6bd74d455  ../validation_v0216/factory.raw
+c49a9aea0386758b69fc9f7d279e6935fdaf151fb690cfb87ef18cc6bd74d455  ../validation_v0217/factory.raw
+
+--- audit_pedal_migration_v019.log ---
+32,0,RETAIN,Texas Flood - Dual Combo
+32,1,RETAIN,Texas Flood - Dual Combo
+33,0,RETAIN,Pride and Joy - Clean + Drive
+33,1,RETAIN,Pride and Joy - Clean + Drive
+36,0,RETAIN,Lenny - Twin / Steel String
+36,1,RETAIN,Lenny - Twin / Steel String
+37,0,RETAIN,1984 - Four Combo Stack
+37,1,RETAIN,1984 - Four Combo Stack
+37,2,RETAIN,1984 - Four Combo Stack
+37,3,RETAIN,1984 - Four Combo Stack
+38,0,RETAIN,1988 - Major / Steel String
+38,1,RETAIN,1988 - Major / Steel String
+39,0,RETAIN,1990 - Double Tweed
+39,1,RETAIN,1990 - Double Tweed
+40,-1,RETAIN,Voodoo Child - Wah / Dual Stack
+40,0,RETAIN,Voodoo Child - Wah / Dual Stack
+40,1,RETAIN,Voodoo Child - Wah / Dual Stack
+41,0,RETAIN,Riviera - Spacious Clean
+41,1,RETAIN,Riviera - Spacious Clean
+75,0,PASS,Super Reverb - Reference (4x10)
+76,0,PASS,Super Reverb - Reference (cab bypass)
+118,0,RETAIN,Cold Shot - Vibratone Crossover
+118,1,RETAIN,Cold Shot - Vibratone Crossover
+119,0,RETAIN,Cold Shot - Dedicated Rotary Driver
+119,1,RETAIN,Cold Shot - Dedicated Rotary Driver
+120,0,RETAIN,Late 80s - Major / Steel / Rotary
+120,1,RETAIN,Late 80s - Major / Steel / Rotary
+120,2,RETAIN,Late 80s - Major / Steel / Rotary
+
+--- test_amp_panel.log ---
+25584 registered amplifier model/viewport layouts, 126854 identical 29px drawable knob areas, 45838 disjoint live switch cells; bounds and aspect checks passed.
+
+--- test_cab_photo.log ---
+6 mapped images and all source crops, 224 cabinet/IR/NAM states, and 1066 cabinet layout sizes passed.
+
+--- test_circuits.log ---
+Unique parameter IDs: 1237; 43 legacy + 6 circuit presets + 26 researched
+Tone stack, bias and diode KCL passed (max residual 9.76482e-12 A)
+Independent switches, TS variants, stacking, order and bypass smoothing passed
+Circuit presets: 48 mono/stereo sample-rate cases; peak 0.565608
+External amp/cab hook and captured-cab double-filter avoidance passed
+
+--- test_engine.log ---
+Oversampling: FIR latency 16 samples; impulse sum 1
+Preset sweep: 320 cases, RMS 0.0427755 .. 0.37837, max peak 0.928605
+Block-size invariance: passed
+Silence, malformed input, extreme automation and feedback decay: passed
+All DSP checks passed in 3.33 s
+
+--- test_native.log ---
+Native route: startup/restart mute, sparse device channels, ramp/trim, fail-closed I/O, mono fold, oversized blocks, safe samples, four-chain fallback and DSP equality at four sample rates passed.
+
+--- test_rig.log ---
+Unique automatable IDs: 239
+Legacy routing equivalence: passed (16 extra fixed samples)
+Parallel sum, mute, solo, polarity, pan, alignment, silence: passed
+Shared pedalboard changes pre-split signal: passed
+Rotary crossover conservation, directional stereo, 40/340 RPM, motor ramps: passed
+Rig sweep: 110 cases; peak 0.419563; four active lanes and variable host blocks passed
+Four-lane extreme automation and malformed input: passed
+All multi-amp DSP checks passed.
+
+--- test_signal_flow.log ---
+1066 Signal Flow diagram layouts passed.
+
+--- test_studio_room.log ---
+14250 projected mic poses, 85500 relative drag/clamp checks, 64 independent parameter IDs and 1066 editor layouts passed.
+
+--- test_ui_layout.log ---
+13858 rack layout cases passed: shared 126x25 power control is contained by the dark faceplate.
+
+--- test_v010.log ---
+44100 Hz: movable dynamics deltas 0.0591805 / 1.11497
+48000 Hz: movable dynamics deltas 0.0592131 / 1.11296
+96000 Hz: movable dynamics deltas 0.0518859 / 1.07646
+192000 Hz: movable dynamics deltas 0.0496595 / 0.975877
+Legacy explicit rack reorder delta 0.0286578
+All reorder/mask/compatibility checks passed; 153 empty global independent presets, 4 active front chains preserved.
+
+--- test_v0131.log ---
+Stereo trims/master, unchanged stems, mono, standby installation and 2132 mixer layouts passed at 44.1/48/96/192 kHz.
+
+--- test_v014.log ---
+10660 pedalboard layouts, 586300 device placements, 25584 legacy cards, 5 photo masks, 10 style mappings and condenser alignment passed.
+
+--- test_v015.log ---
+77 unchanged SRV factory IDs, 35 appended Clapton IDs and unique stable IDs, SRV/Clapton artist filters, User/Favorites, and non-program navigation IDs passed.
+
+--- test_v016.log ---
+Seven-node tone stack vs independent complex AC solve: max absolute error 5.88052e-12
+Bright high RMS 0.502974
+Zero volume RMS 0.00411977
+Low jack RMS 0.452339
+Bass min/max delta 0.349763
+Middle min/max delta 0.14494
+Treble min/max delta 0.320734
+Presence min/max delta 0.00824764
+Amp drive min/max delta 0.52868
+Master min/max delta 0.590342
+Supply sag min/max delta 0.0865184
+Tube bias min/max delta 0.108909
+All six input routes stable at 44100 Hz
+All six input routes stable at 48000 Hz
+All six input routes stable at 96000 Hz
+All six input routes stable at 192000 Hz
+Four lanes: 0.619643 s per 1s audio; worst block 7.41055ms; RMS 0.274705/0.266433
+Bluesbreaker circuits, input loading, physical controls, four-lane processing and all 11 summary mappings passed.
+
+--- test_v017.log ---
+Bluesbreaker OD Gain delta 0.305649
+Bluesbreaker OD Tone delta 0.219589
+Bluesbreaker OD Volume delta 0.264727
+Timmy V2 Gain delta 0.495586
+Timmy V2 Volume delta 1.57654
+Timmy V2 Bass cut delta 0.489636
+Timmy V2 Treble cut delta 0.212979
+Timmy V2 Clipping delta 0.116855
+Gladio SC Gain delta 0.36393
+Gladio SC Volume delta 0.704555
+Gladio SC Tone delta 0.121614
+Gladio SC Clean delta 0.0987065
+Gladio SC Compression delta 0.197554
+Four lanes with all three new drives + boost, 1 sec at 48k: 0.524363 sec
+1716 insertion codes, 20000 permutations, standby/remove, controls, order, 18 Clapton presets, multi-lane and geometry passed.
+
+--- test_v0171.log ---
+44100 Hz idle noise 0.000198563 -> 0
+48000 Hz idle noise 0.000197262 -> 0
+96000 Hz idle noise 0.000191916 -> 0
+192000 Hz idle noise 0.00019024 -> 0
+26-device exact ordering, independent TS808 stack, standby/remove, all-lane idle suppression and layout passed
+
+--- test_v018.log ---
+44100 JTM45/100 KT66 RMS 0.0504714
+44100 Champ 5F1 RMS 0.0185445
+44100 HD-130 Reverb RMS 0.0793247
+44100 AC30 Top Boost RMS 0.0376069
+44100 Dual Showman Reverb RMS 0.0387061
+44100 Super Lead 100 EL34 RMS 0.0600817
+44100 Blackface / Silverface Champ RMS 0.00560879
+48000 JTM45/100 KT66 RMS 0.0507206
+48000 Champ 5F1 RMS 0.01867
+48000 HD-130 Reverb RMS 0.0797199
+48000 AC30 Top Boost RMS 0.0376695
+48000 Dual Showman Reverb RMS 0.0387533
+48000 Super Lead 100 EL34 RMS 0.0601213
+48000 Blackface / Silverface Champ RMS 0.00562422
+96000 JTM45/100 KT66 RMS 0.0513789
+96000 Champ 5F1 RMS 0.0188699
+96000 HD-130 Reverb RMS 0.0805593
+96000 AC30 Top Boost RMS 0.0380506
+96000 Dual Showman Reverb RMS 0.0389492
+96000 Super Lead 100 EL34 RMS 0.0606391
+96000 Blackface / Silverface Champ RMS 0.00565265
+192000 JTM45/100 KT66 RMS 0.0513958
+192000 Champ 5F1 RMS 0.0189979
+192000 HD-130 Reverb RMS 0.0803302
+192000 AC30 Top Boost RMS 0.0382981
+192000 Dual Showman Reverb RMS 0.0389133
+192000 Super Lead 100 EL34 RMS 0.0604935
+192000 Blackface / Silverface Champ RMS 0.00561176
+JTM45/100 KT66 settled silence peak 2.52234e-44
+Champ 5F1 settled silence peak 2.52234e-44
+HD-130 Reverb settled silence peak 0
+AC30 Top Boost settled silence peak 2.52234e-44
+Dual Showman Reverb settled silence peak 0
+Super Lead 100 EL34 settled silence peak 2.52234e-44
+Blackface / Silverface Champ settled silence peak 2.52234e-44
+Four modern lanes, 1 second at 48 kHz: 0.262488 s; RMS 0.0357073
+Vintage amp/cab, isolated variants, duplicate bypass, rotary mix/ramp/stereo and new program tests passed.
+
+--- test_v0181.log ---
+112 Couldn't Stand - Live Stack / Modern variant 0 level change -0.118038 dB; peak 0.559272 high input 0.562503
+112 Couldn't Stand - Live Stack / Modern variant 1 level change 0.117363 dB; peak 0.544199 high input 0.542002
+113 Montreux - Raw Blues / Modern variant 0 level change -0.301852 dB; peak 0.685588 high input 0.723001
+113 Montreux - Raw Blues / Modern variant 1 level change 0.286352 dB; peak 0.640911 high input 0.669785
+114 El Mocambo - Hot Combo / Modern variant 0 level change -0.0717886 dB; peak 0.665531 high input 0.669974
+114 El Mocambo - Hot Combo / Modern variant 1 level change -0.0117415 dB; peak 0.621263 high input 0.628709
+115 1990 - Tweed Stack / Modern variant 0 level change -0.0368112 dB; peak 0.731433 high input 0.791174
+115 1990 - Tweed Stack / Modern variant 1 level change 0.0836239 dB; peak 0.704829 high input 0.791558
+116 Raw Blues Fuzz / Modern variant 0 level change 2.45327e-05 dB; peak 0.793753 high input 0.848925
+116 Raw Blues Fuzz / Modern variant 1 level change -0.00135715 dB; peak 0.751033 high input 0.826884
+117 Glass Clean - High Headroom / Modern variant 0 level change 0.0366695 dB; peak 0.16631 high input 0.440706
+117 Glass Clean - High Headroom / Modern variant 1 level change 0.00505967 dB; peak 0.214394 high input 0.525214
+118 Cold Shot - Vibratone Crossover variant 0 level change -0.0706509 dB; peak 0.3557 high input 0.472732
+118 Cold Shot - Vibratone Crossover variant 1 level change 0.155697 dB; peak 0.391342 high input 0.497582
+119 Cold Shot - Dedicated Rotary Driver variant 0 level change 0.00702385 dB; peak 0.232382 high input 0.319051
+119 Cold Shot - Dedicated Rotary Driver variant 1 level change -0.0961308 dB; peak 0.212996 high input 0.292201
+120 Late 80s - Major / Steel / Rotary variant 0 level change 0.0119198 dB; peak 0.174244 high input 0.28768
+120 Late 80s - Major / Steel / Rotary variant 1 level change -0.0874424 dB; peak 0.189311 high input 0.267561
+121 AB763 - Cold Shot Crossover variant 0 level change -0.156363 dB; peak 0.472513 high input 0.603024
+121 AB763 - Cold Shot Crossover variant 1 level change 0.196556 dB; peak 0.580369 high input 0.637798
+122 Couldn't Stand the Weather / Rotary variant 0 level change -0.139231 dB; peak 0.403884 high input 0.512522
+122 Couldn't Stand the Weather / Rotary variant 1 level change 0.21021 dB; peak 0.443044 high input 0.519348
+123 Cold Shot / Vibratone variant 0 level change -0.318978 dB; peak 0.25752 high input 0.313573
+123 Cold Shot / Vibratone variant 1 level change 0.340964 dB; peak 0.288858 high input 0.337281
+124 Tin Pan Alley / Low Rotor variant 0 level change -0.111826 dB; peak 0.336014 high input 0.495718
+124 Tin Pan Alley / Low Rotor variant 1 level change 0.0800451 dB; peak 0.355603 high input 0.459861
+125 Look at Little Sister / Rhythm variant 0 level change -0.132507 dB; peak 0.439642 high input 0.549358
+125 Look at Little Sister / Rhythm variant 1 level change 0.0692337 dB; peak 0.462184 high input 0.541492
+126 1967 - Tales of Brave Ulysses (Clyde McCoy) variant 0 level change 0.397923 dB; peak 0.229945 high input 0.477406
+126 1967 - Tales of Brave Ulysses (Clyde McCoy) variant 1 level change -0.472665 dB; peak 0.280969 high input 0.584212
+127 1969 - Badge (live-style Leslie) variant 0 level change 0.752905 dB; peak 0.151153 high input 0.270013
+127 1969 - Badge (live-style Leslie) variant 1 level change -0.657269 dB; peak 0.148042 high input 0.256512
+128 1969 - Presence of the Lord (Dual Showman) variant 0 level change 0.855477 dB; peak 0.17577 high input 0.533082
+128 1969 - Presence of the Lord (Dual Showman) variant 1 level change -0.948229 dB; peak 0.185835 high input 0.576025
+129 1970 - Layla (Champ 5F1) variant 0 level change -0.0829835 dB; peak 0.379876 high input 0.416576
+129 1970 - Layla (Champ 5F1) variant 1 level change 0.118128 dB; peak 0.367386 high input 0.398062
+130 1970 - Bell Bottom Blues (Blackface Champ) variant 0 level change 1.16842 dB; peak 0.276207 high input 0.751231
+130 1970 - Bell Bottom Blues (Blackface Champ) variant 1 level change -1.17364 dB; peak 0.248601 high input 0.704739
+131 1970 - Why Does Love Got to Be So Sad (Champ 5F1) variant 0 level change -0.162575 dB; peak 0.387734 high input 0.414685
+131 1970 - Why Does Love Got to Be So Sad (Champ 5F1) variant 1 level change 0.0791868 dB; peak 0.371102 high input 0.395423
+132 unique program IDs, 73 primary (51 SRV/22 Clapton), 59 archived; 20 revisions calibrated, no song deletions, seven distinct panel mappings.
+
+--- test_v019.log ---
+Factory compatibility, 2 verified pedal migrations, both stand-base depth handles, centered pedal rows and model-proportional amp heads passed.
+
+--- test_v020.log ---
+Centered rows, rotary guide mapping and independent motor telemetry passed at four sample rates.
+
+--- test_v0202.log ---
+NAM flat, response, automation, native fallback, full-rig and pre-cab EQ at 44100 Hz passed
+NAM flat, response, automation, native fallback, full-rig and pre-cab EQ at 48000 Hz passed
+NAM flat, response, automation, native fallback, full-rig and pre-cab EQ at 96000 Hz passed
+NAM flat, response, automation, native fallback, full-rig and pre-cab EQ at 192000 Hz passed
+Four independent NAM chains and motor-phase atlas geometry passed.
+
+--- test_v0203.log ---
+v0.20.3: 144 phase slots, wrap, disjoint atlas geometry, portrait and fallback hit tests, independent DSP motion and bypass hold passed.
+
+--- test_v0204.log ---
+v0.20.4: all 60 source tiles, contiguous loop and wrap, independent phase selection, four sample rates, bypass and MIC geometry passed.
+
+--- test_v021.log ---
+157 metadata entries by permanent IDs/inheritance; unchanged 73 prior primary and 59 archive, independent 25-preset Hendrix bank, blank startup/restore/filter and explicit selection passed.
+
+--- test_v0211.log ---
+44100 JTM45/100 KT66 (early revision) RMS 0.0516755 silent RMS 3.20046e-12
+44100 JTM100 Black Flag EL34 (1967) RMS 0.0608597 silent RMS 2.73741e-12
+44100 Super Lead 100 EL34 (1969-70) RMS 0.0665657 silent RMS 2.38019e-12
+44100 Blackface Showman (non-reverb) RMS 0.0628178 silent RMS 0
+48000 JTM45/100 KT66 (early revision) RMS 0.0519253 silent RMS 4.33389e-12
+48000 JTM100 Black Flag EL34 (1967) RMS 0.0612678 silent RMS 3.7106e-12
+48000 Super Lead 100 EL34 (1969-70) RMS 0.0666069 silent RMS 3.31677e-12
+48000 Blackface Showman (non-reverb) RMS 0.0628359 silent RMS 0
+96000 JTM45/100 KT66 (early revision) RMS 0.052679 silent RMS 9.90657e-12
+96000 JTM100 Black Flag EL34 (1967) RMS 0.0622403 silent RMS 8.48949e-12
+96000 Super Lead 100 EL34 (1969-70) RMS 0.0672496 silent RMS 7.94496e-12
+96000 Blackface Showman (non-reverb) RMS 0.0637607 silent RMS 0
+192000 JTM45/100 KT66 (early revision) RMS 0.0530432 silent RMS 2.18873e-11
+192000 JTM100 Black Flag EL34 (1967) RMS 0.0626885 silent RMS 1.87973e-11
+192000 Super Lead 100 EL34 (1969-70) RMS 0.0671436 silent RMS 1.83357e-11
+192000 Blackface Showman (non-reverb) RMS 0.0646118 silent RMS 0
+Four revision amplifiers, five cabinets, duplicate pedal variants and optical modes: all rates passed.
+
+--- test_v0212.log ---
+Filmosound 385 (6V6) 44100 Hz RMS 0.193426
+Filmosound 385 (6V6) 48000 Hz RMS 0.194143
+Filmosound 385 (6V6) 96000 Hz RMS 0.198857
+Filmosound 385 (6V6) 192000 Hz RMS 0.199368
+Silvertone 1484 Twin Twelve 44100 Hz RMS 0.248674
+Silvertone 1484 Twin Twelve 48000 Hz RMS 0.249364
+Silvertone 1484 Twin Twelve 96000 Hz RMS 0.251805
+Silvertone 1484 Twin Twelve 192000 Hz RMS 0.247897
+
+--- test_v0213.log ---
+132 Purple Haze - rhythm 44100 RMS 0.184754 peak 0.512125 strong 0.553266 silence RMS 6.70609e-11
+132 Purple Haze - rhythm 48000 RMS 0.184911 peak 0.511269 strong 0.551768 silence RMS 6.70443e-11
+132 Purple Haze - rhythm 96000 RMS 0.185646 peak 0.511982 strong 0.552475 silence RMS 6.71151e-11
+132 Purple Haze - rhythm 192000 RMS 0.185686 peak 0.511031 strong 0.553463 silence RMS 6.71263e-11
+133 Purple Haze - octave lead 44100 RMS 0.173356 peak 0.447816 strong 0.489837 silence RMS 6.6452e-11
+133 Purple Haze - octave lead 48000 RMS 0.173269 peak 0.446028 strong 0.488689 silence RMS 6.64309e-11
+133 Purple Haze - octave lead 96000 RMS 0.173596 peak 0.449687 strong 0.488485 silence RMS 6.65013e-11
+133 Purple Haze - octave lead 192000 RMS 0.173967 peak 0.439516 strong 0.474229 silence RMS 6.6509e-11
+134 Fire - rhythm 44100 RMS 0.180475 peak 0.474423 strong 0.545379 silence RMS 6.29014e-11
+134 Fire - rhythm 48000 RMS 0.180621 peak 0.474519 strong 0.545187 silence RMS 6.28799e-11
+134 Fire - rhythm 96000 RMS 0.181287 peak 0.47515 strong 0.54515 silence RMS 6.29448e-11
+134 Fire - rhythm 192000 RMS 0.181499 peak 0.475049 strong 0.545769 silence RMS 6.29497e-11
+135 Fire - lead 44100 RMS 0.176703 peak 0.438548 strong 0.507112 silence RMS 6.68922e-11
+135 Fire - lead 48000 RMS 0.176623 peak 0.438519 strong 0.506314 silence RMS 6.68715e-11
+135 Fire - lead 96000 RMS 0.177001 peak 0.439513 strong 0.506364 silence RMS 6.69417e-11
+135 Fire - lead 192000 RMS 0.177602 peak 0.422227 strong 0.483284 silence RMS 6.69493e-11
+136 Foxey Lady 44100 RMS 0.19224 peak 0.557203 strong 0.550946 silence RMS 7.2278e-11
+136 Foxey Lady 48000 RMS 0.192412 peak 0.556272 strong 0.549446 silence RMS 7.22642e-11
+136 Foxey Lady 96000 RMS 0.193268 peak 0.556761 strong 0.550927 silence RMS 7.23405e-11
+136 Foxey Lady 192000 RMS 0.193036 peak 0.558439 strong 0.560977 silence RMS 7.23558e-11
+137 Hey Joe - clean/lead 44100 RMS 0.0940064 peak 0.191251 strong 0.334981 silence RMS 5.92424e-11
+137 Hey Joe - clean/lead 48000 RMS 0.0940989 peak 0.191421 strong 0.335018 silence RMS 5.92309e-11
+137 Hey Joe - clean/lead 96000 RMS 0.094511 peak 0.192315 strong 0.336332 silence RMS 5.92934e-11
+137 Hey Joe - clean/lead 192000 RMS 0.0947236 peak 0.192714 strong 0.336809 silence RMS 5.93059e-11
+138 Red House 44100 RMS 0.0967742 peak 0.198248 strong 0.28513 silence RMS 4.51578e-11
+138 Red House 48000 RMS 0.0968627 peak 0.198329 strong 0.285075 silence RMS 4.51516e-11
+138 Red House 96000 RMS 0.0972669 peak 0.198766 strong 0.285555 silence RMS 4.51996e-11
+138 Red House 192000 RMS 0.0974667 peak 0.198961 strong 0.28565 silence RMS 4.52116e-11
+139 Manic Depression 44100 RMS 0.185102 peak 0.50123 strong 0.559224 silence RMS 6.74883e-11
+139 Manic Depression 48000 RMS 0.185263 peak 0.501526 strong 0.558869 silence RMS 6.74688e-11
+139 Manic Depression 96000 RMS 0.185998 peak 0.502123 strong 0.559424 silence RMS 6.75397e-11
+139 Manic Depression 192000 RMS 0.186229 peak 0.501952 strong 0.55974 silence RMS 6.75487e-11
+140 The Wind Cries Mary 44100 RMS 0.0868964 peak 0.179744 strong 0.354003 silence RMS 7.81097e-11
+140 The Wind Cries Mary 48000 RMS 0.0869968 peak 0.179957 strong 0.354196 silence RMS 7.80974e-11
+140 The Wind Cries Mary 96000 RMS 0.0875098 peak 0.181586 strong 0.356494 silence RMS 7.81802e-11
+140 The Wind Cries Mary 192000 RMS 0.0877838 peak 0.182495 strong 0.357673 silence RMS 7.81995e-11
+141 Killing Floor (Monterey live) 44100 RMS 0.0993719 peak 0.237252 strong 0.297571 silence RMS 2.91527e-11
+141 Killing Floor (Monterey live) 48000 RMS 0.0994921 peak 0.237265 strong 0.297409 silence RMS 2.91435e-11
+141 Killing Floor (Monterey live) 96000 RMS 0.0999699 peak 0.237689 strong 0.297639 silence RMS 2.91736e-11
+141 Killing Floor (Monterey live) 192000 RMS 0.10016 peak 0.237855 strong 0.297281 silence RMS 2.91762e-11
+142 Wild Thing (Monterey live) 44100 RMS 0.197031 peak 0.567078 strong 0.560414 silence RMS 5.5487e-11
+142 Wild Thing (Monterey live) 48000 RMS 0.197187 peak 0.567164 strong 0.560572 silence RMS 5.54747e-11
+142 Wild Thing (Monterey live) 96000 RMS 0.198036 peak 0.568331 strong 0.560758 silence RMS 5.55323e-11
+142 Wild Thing (Monterey live) 192000 RMS 0.197956 peak 0.568123 strong 0.566693 silence RMS 5.55414e-11
+143 Little Wing - clean 44100 RMS 0.0781109 peak 0.170365 strong 0.342609 silence RMS 7.65021e-11
+143 Little Wing - clean 48000 RMS 0.0782839 peak 0.170357 strong 0.342823 silence RMS 7.65166e-11
+143 Little Wing - clean 96000 RMS 0.0789779 peak 0.168852 strong 0.344946 silence RMS 7.65913e-11
+143 Little Wing - clean 192000 RMS 0.0792352 peak 0.167698 strong 0.345866 silence RMS 7.66189e-11
+144 Spanish Castle Magic 44100 RMS 0.215407 peak 0.606495 strong 0.631521 silence RMS 5.92088e-11
+144 Spanish Castle Magic 48000 RMS 0.21555 peak 0.606989 strong 0.629471 silence RMS 5.9191e-11
+144 Spanish Castle Magic 96000 RMS 0.216342 peak 0.607333 strong 0.630429 silence RMS 5.9252e-11
+144 Spanish Castle Magic 192000 RMS 0.21625 peak 0.603306 strong 0.63203 silence RMS 5.92581e-11
+145 Castles Made of Sand - clean 44100 RMS 0.092459 peak 0.195653 strong 0.372912 silence RMS 7.837e-11
+145 Castles Made of Sand - clean 48000 RMS 0.0926373 peak 0.19574 strong 0.373047 silence RMS 7.83846e-11
+145 Castles Made of Sand - clean 96000 RMS 0.0933401 peak 0.195045 strong 0.373964 silence RMS 7.84596e-11
+145 Castles Made of Sand - clean 192000 RMS 0.0935811 peak 0.194559 strong 0.374387 silence RMS 7.84867e-11
+146 Bold as Love - lead 44100 RMS 0.15954 peak 0.43463 strong 0.453938 silence RMS 4.43977e-11
+146 Bold as Love - lead 48000 RMS 0.159701 peak 0.434381 strong 0.454811 silence RMS 4.4406e-11
+146 Bold as Love - lead 96000 RMS 0.160389 peak 0.432568 strong 0.454679 silence RMS 4.44459e-11
+146 Bold as Love - lead 192000 RMS 0.160537 peak 0.431728 strong 0.45604 silence RMS 4.44586e-11
+147 If 6 Was 9 44100 RMS 0.211216 peak 0.594821 strong 0.613983 silence RMS 5.58406e-11
+147 If 6 Was 9 48000 RMS 0.211298 peak 0.594844 strong 0.613363 silence RMS 5.58186e-11
+147 If 6 Was 9 96000 RMS 0.211896 peak 0.596145 strong 0.613578 silence RMS 5.58758e-11
+147 If 6 Was 9 192000 RMS 0.211951 peak 0.595408 strong 0.617352 silence RMS 5.58777e-11
+148 Voodoo Chile (long jam) 44100 RMS 0.103214 peak 0.277246 strong 0.289534 silence RMS 0
+148 Voodoo Chile (long jam) 48000 RMS 0.103252 peak 0.277248 strong 0.289989 silence RMS 0
+148 Voodoo Chile (long jam) 96000 RMS 0.103464 peak 0.277564 strong 0.290101 silence RMS 0
+148 Voodoo Chile (long jam) 192000 RMS 0.103562 peak 0.277589 strong 0.290075 silence RMS 0
+149 Voodoo Child (Slight Return) 44100 RMS 0.196372 peak 0.303933 strong 0.31385 silence RMS 5.65729e-11
+149 Voodoo Child (Slight Return) 48000 RMS 0.196246 peak 0.303626 strong 0.313609 silence RMS 5.65621e-11
+149 Voodoo Child (Slight Return) 96000 RMS 0.196585 peak 0.30425 strong 0.314102 silence RMS 5.6622e-11
+149 Voodoo Child (Slight Return) 192000 RMS 0.196515 peak 0.303817 strong 0.313455 silence RMS 5.66301e-11
+150 All Along the Watchtower - electric lead 44100 RMS 0.160156 peak 0.4282 strong 0.460071 silence RMS 4.36908e-11
+150 All Along the Watchtower - electric lead 48000 RMS 0.160329 peak 0.428388 strong 0.459962 silence RMS 4.36988e-11
+150 All Along the Watchtower - electric lead 96000 RMS 0.161073 peak 0.428147 strong 0.460692 silence RMS 4.37372e-11
+150 All Along the Watchtower - electric lead 192000 RMS 0.161316 peak 0.427994 strong 0.462054 silence RMS 4.37489e-11
+151 Come On (Part One) 44100 RMS 0.224809 peak 0.616413 strong 0.514448 silence RMS 6.33211e-11
+151 Come On (Part One) 48000 RMS 0.22475 peak 0.61558 strong 0.51433 silence RMS 6.3309e-11
+151 Come On (Part One) 96000 RMS 0.22497 peak 0.617315 strong 0.515875 silence RMS 6.33767e-11
+151 Come On (Part One) 192000 RMS 0.22454 peak 0.612724 strong 0.495371 silence RMS 6.33861e-11
+152 Rainy Day, Dream Away 44100 RMS 0.0337024 peak 0.117036 strong 0.206183 silence RMS 0
+152 Rainy Day, Dream Away 48000 RMS 0.0337269 peak 0.117158 strong 0.206487 silence RMS 0
+152 Rainy Day, Dream Away 96000 RMS 0.033941 peak 0.116821 strong 0.206786 silence RMS 0
+152 Rainy Day, Dream Away 192000 RMS 0.0340521 peak 0.116019 strong 0.206064 silence RMS 0
+153 The Star-Spangled Banner (Woodstock live) 44100 RMS 0.189994 peak 0.296957 strong 0.304169 silence RMS 5.45675e-11
+153 The Star-Spangled Banner (Woodstock live) 48000 RMS 0.189792 peak 0.29635 strong 0.303658 silence RMS 5.45572e-11
+153 The Star-Spangled Banner (Woodstock live) 96000 RMS 0.190175 peak 0.296876 strong 0.303469 silence RMS 5.46152e-11
+153 The Star-Spangled Banner (Woodstock live) 192000 RMS 0.1902 peak 0.296402 strong 0.302577 silence RMS 5.46233e-11
+154 Machine Gun 44100 RMS 0.187119 peak 0.293376 strong 0.3099 silence RMS 5.66679e-11
+154 Machine Gun 48000 RMS 0.186969 peak 0.293302 strong 0.309682 silence RMS 5.66614e-11
+154 Machine Gun 96000 RMS 0.187537 peak 0.295176 strong 0.313072 silence RMS 5.67218e-11
+154 Machine Gun 192000 RMS 0.187418 peak 0.292769 strong 0.309852 silence RMS 5.6734e-11
+155 Who Knows 44100 RMS 0.22054 peak 0.595273 strong 0.562294 silence RMS 6.49198e-11
+155 Who Knows 48000 RMS 0.220469 peak 0.595244 strong 0.561881 silence RMS 6.49127e-11
+155 Who Knows 96000 RMS 0.220678 peak 0.595915 strong 0.560362 silence RMS 6.49825e-11
+155 Who Knows 192000 RMS 0.219775 peak 0.588717 strong 0.529645 silence RMS 6.49966e-11
+156 Message to Love 44100 RMS 0.191292 peak 0.298394 strong 0.317498 silence RMS 5.63482e-11
+156 Message to Love 48000 RMS 0.191191 peak 0.297887 strong 0.317359 silence RMS 5.63385e-11
+156 Message to Love 96000 RMS 0.191667 peak 0.298108 strong 0.31926 silence RMS 5.63984e-11
+156 Message to Love 192000 RMS 0.191585 peak 0.297702 strong 0.316853 silence RMS 5.64075e-11
+25 independent Hendrix slots verified; modern board and circuit selection, 100 sample-rate cases, strong-input and silence tests; corrected panel aspect and bounds.
+
+--- test_v0214.log ---
+68 independent microphone audio comparisons across four rates; original/bypass/shared compatibility; 75 rotary drag inverses; unique circuit IDs.
+
+--- test_v0215.log ---
+36 fuzz circuit cases, 24 quiet primary/duplicate pedal board cases; fixed stem gain, split equality, fixed match, no-input rejection, 12 feedback cases, MIDI channel/CC filtering passed.
+
+--- test_v05.log ---
+Classic WaveNet and LSTM analytic diagnostic vectors passed
+IR FFT vs direct convolution max error 1.63913e-07; stereo and resampling passed
+Twin, TS10 distinction and mono DI equivalence passed
+Four circuit lanes: pre-protection peak 19.7214, protected peak 0.9, average block budget 39.2186%
+Seven reverb algorithms, effect switch bypass and retained knob settings passed
+All 26 researched song presets rendered
+
+--- test_v06.log ---
+Routing: main+stem, own-only, disabled-bus fallback, mute and inactive stem clearing passed
+Cabinet: independent left/right paths; second mic blend affects only selected cabinet; separate IRs passed
+
+--- test_v061.log ---
+Four lanes, eight independent native/IR cabinet routes and distinct NAM-like amp objects passed
+X/Y/distance, symmetric cone, independent mic 2 and captured IR/full NAM bypass passed
+Distance propagation at 8–192 kHz, block invariance and bounded rapid motion passed
+
+--- test_v07.log ---
+Detent 1: high at 4k 0.0526039, low at 120 0.0870087
+Detent 2: high at 4k 0.0458305, low at 120 0.0771346
+Detent 3: high at 4k 0.0403088, low at 120 0.0641614
+Detent 4: high at 4k 0.0371498, low at 120 0.0510653
+Detent 5: high at 4k 0.0356815, low at 120 0.0365469
+Detent 6: high at 4k 0.0347932, low at 120 0.0238707
+Detent 7: high at 4k 0.0361012, low at 120 0.0130476
+#002 RMS 0.0707944
+Rock / Jazz delta 0.0222053
+Bright delta 0.0070144
+Deep delta 0.0124139
+Mid accent delta 0.012773
+High filter delta 0.016284
+Low filter delta 0.107072
+Amp drive delta 0.348244
+Master delta 0.133437
+Bass delta 0.0292436
+Middle delta 0.116919
+Treble delta 0.0790294
+Presence delta 0.00112452
+Supply sag delta 0.00034219
+Tube bias delta 0.015378
+Stable at 44100 Hz
+Stable at 48000 Hz
+Stable at 96000 Hz
+Stable at 192000 Hz
+Four #002 lanes 2s audio: 0.481548s, 24.0774% realtime, worst block 1.37904 ms
+#002 independent controls, legacy compatibility, stem isolation, and audio-rate stability passed
+
+--- test_v08.log ---
+Fuzz/boost reorder delta 2.32311
+Effect order 0 delta 0
+Effect order 1 delta 0.0303593
+Effect order 2 delta 0.108265
+Effect order 3 delta 0.114724
+Effect order 4 delta 0.0728446
+Effect order 5 delta 0.116186
+40320 pedal orders, 6 effect orders, bypass/removal, legacy compatibility, Tone Lane isolation and global routing passed
+
+--- test_v09.log ---
+RLC transfer checked at 16 rate/frequency points; 3 kHz 1M vs 10k: 1.49491 vs 0.193793
+AB763 refinement delta 0.00757217
+TS variant 0 refined delta 0.136272
+TS variant 1 refined delta 0.137313
+TS variant 2 refined delta 0.133092
+4 refined AB763 + TS, both aux, loading: 2s audio in 0.898233s; worst block 19.0307 ms (Linux only)
+739 unique IDs including 9 v0.10 ordering IDs; drag insertion, loading, two stereo aux returns, send/mute/stem routing, refinement and legacy rack power passed
+
+--- test_v091.log ---
+Ring and FIR exact samples; 392 configurations x 2 frequencies, max complex response error 9.77953e-10; max topology difference 0.0248577
+--- Tests/audit_branding.py ---
+v0.21.7 branding, identity, header bounds, state paths, Windows scripts and CI paths passed.
+--- Tests/audit_native_source.py ---
+Native entry, shared DSP/editor, device lifecycle, mute, session files, disabled DAW stems and Windows build wiring passed.
+--- Tests/audit_ui_text.py ---
+42 application C++ files: printable ASCII only; routing and rack layout wiring checks passed.
+Shared cabinet artwork, legacy asset retention, masking and mouse wiring checks passed.
+Studio room asset, view, live mic gesture and state-mask wiring checks passed.
+Standby, stereo meter/fader and append-only parameter wiring checks passed.
+Pedal photo asset/controls, live standby and shared condenser wiring passed.
+Full-opacity direct photo rendering, artist hierarchy, legacy data path, product name and VST3 identity wiring passed.
+Lane panel assets, full-opacity overview, Bluesbreaker selector and appended state wiring passed.
+v0.17.1: changed-only model menu sync, popup guard, full-rig NAM guard, appended parameters and 4x12 artwork passed.
+v0.18: vintage amplifier and cabinet menus, append-only variant IDs and all six cabinet sprites verified.
+v0.19.0: seven distinct embedded panel assets, archive selection and original program IDs verified.
+v0.20.0: original engine compatibility, Signal Chain labels, no pedalboard selector or artwork, rotary telemetry and amplifier images verified.
+v0.20.1: nine unbroken photo shell assets, original panel preservation, fifth Mixer subtab, routing topology and rotary masks passed.
+v0.20.2: NAM tone binding and defaults, generic faceplate, normalized panel placement, and independent rotary atlas binding passed.
+v0.20.4: original photo atlas dimensions, independent source-phase lookup, lazy decode, fitted MIC geometry and refresh wiring passed.
+--- Tests/audit_v0211_source.py ---
+NAM loader-only, switch bank, append-only IDs, direct variant install and native default-ASIO source checks passed.
+--- Tests/audit_v0212_source.py ---
+Standalone and VST3 packaging, AB763 activation, retained binding, mic-only rotary guides, embedded artwork and append-only IDs passed.
+--- Tests/audit_v0213_source.py ---
+Shared image registration, RGBA shell encoding and SHA-256, live panel sizing, both build targets and v0.21.3 test wiring passed.
+--- Tests/audit_v0214_source.py ---
+v0.21.4: registered cabinet art/dimensions/hashes, append-only automation, shared both-target wiring, animated rotary art, independent draggable mic gestures and controls passed.
+--- Tests/audit_v0215_source.py ---
+v0.21.5: shared sources, append-only parameter layout, IR loader, NAM bank, slant sprite, MIDI and test wiring passed.
+--- Tests/audit_v0217_art.py ---
+super: 1147x378, safe face=(97,121,950,83), 4 transparent corners, SHA256=a859ecc025404f4a49083d8408bd96fe76659728ab820fbcc9410fb3f4e02b09
+tweed: 1044x416, safe face=(85,118,874,95), 4 transparent corners, SHA256=add717629ea06295acfbccc999a10048e3e2f5b9f60be1f3b94c17cac2a08e06
+boutique: 1084x440, safe face=(59,270,969,90), 4 transparent corners, SHA256=b644a62e8f0a296958d644d703a2b09889c083e72fc56261afa10e7960ba2161
+major: 1089x544, safe face=(58,384,970,81), 4 transparent corners, SHA256=e1f8f1d47321da54131a1039eac0381dc2f0cb77204d4596333f20a2ddd56569
+singer: 1116x529, safe face=(58,334,1003,114), 4 transparent corners, SHA256=975d6e2f43eb7bdfe27a49a3f671356e91cd5c12eb6586d0df5924a5c6c59353
+twin: 1159x430, safe face=(85,115,980,87), 4 transparent corners, SHA256=eb7511f9ed619cc1a078ca9f7c40c0a581f51cd5f2e2f28081f2c426cc0b5193
+club: 865x311, safe face=(54,196,752,60), 4 transparent corners, SHA256=4995f74cfa20bf81847f05cd1eedd34a431337e2a4d3f4024eb2879373f05429
+nam: 1114x379, safe face=(64,100,989,95), 4 transparent corners, SHA256=fb2f1b2f99ff97a652ce06b2ddf3411567a1b7eec27b39051b44c552d749fb53
+bluesbreaker: 986x418, safe face=(54,276,878,79), 4 transparent corners, SHA256=62628dae9a44aab22272c77b8d0f123704ad255682dd85fc9710ff898700b57e
+plexi: 971x414, safe face=(48,273,870,75), 4 transparent corners, SHA256=098fef8cdfd505dd5ea891714c1052574d95991bacfac4cedb91f62b6b24e2ac
+champ: 641x332, safe face=(52,104,535,82), 4 transparent corners, SHA256=41ad2de4a34c2a9156a517d9200a957fcee04cd981df5a2eebea4227a0c95ec8
+hd130: 1163x480, safe face=(85,118,993,87), 4 transparent corners, SHA256=eb88c0af2d6a73a8199471bd5ca920209ff3da7717efe794093be87a38112be7
+ac30: 1110x427, safe face=(156,127,792,74), 4 transparent corners, SHA256=47b32648e04c130ab3fa0746974e348829e3087bf3a40163c97461fefa5447c1
+showman_reverb: 1276x463, safe face=(80,125,1120,72), 4 transparent corners, SHA256=264ff0987f2db6ea5c306e8320a3201cf42c523328515915d4f40ba77abc1b98
+black_champ: 689x357, safe face=(53,98,577,92), 4 transparent corners, SHA256=6c6ac3940315e6c5d3a09d334aebe0a1b277c311cfa165e2069de2e3daff3bc6
+filmo: 1718x916, safe face=(368,645,980,161), 4 transparent corners, SHA256=67a386746ae3b1604a8009b69f573c11f3185bdc705ef1a15f889081738f1a54
+silver: 1540x519, safe face=(78,167,1384,165), 4 transparent corners, SHA256=11b78afadeb266c5e4b0c1f6861d45d44cbfca7033796a1cdd28892c7d4d9a8f
+24 model registrations / 17 RGBA shell assets passed.
+--- Tests/audit_v021_framework.py ---
+v0.21.0 startup/display wiring, selection/restore paths, playable Hendrix bank, 20 reference records and 25 playable song plans passed.

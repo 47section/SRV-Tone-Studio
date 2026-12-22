@@ -1,0 +1,51 @@
+Blues Tone Studio v0.17.0 portable verification
+Compiler: g++ (Debian 14.2.0-19) 14.2.0
+test_cab_photo: 0
+test_amp_panel: 0
+test_ui_layout: 0
+test_studio_room: 0
+test_v010: 0
+test_circuits: 0
+test_engine: 0
+test_rig: 0
+test_v014: 0
+test_v015: 0
+test_v0131: 0
+test_v016: 0
+test_v017: 0
+test_v06: 0
+test_v061: 0
+test_v05: 0
+test_v08: 0
+test_v07: 0
+test_v091: 0
+test_v09: 0
+All 20 portable suites compiled with -std=c++17 -O2 -UNDEBUG.
+
+Bluesbreaker OD Gain delta 0.305649
+Bluesbreaker OD Tone delta 0.219589
+Bluesbreaker OD Volume delta 0.264727
+Timmy V2 Gain delta 0.495586
+Timmy V2 Volume delta 1.57654
+Timmy V2 Bass cut delta 0.489636
+Timmy V2 Treble cut delta 0.212979
+Timmy V2 Clipping delta 0.116855
+Gladio SC Gain delta 0.36393
+Gladio SC Volume delta 0.704555
+Gladio SC Tone delta 0.121614
+Gladio SC Clean delta 0.0987065
+Gladio SC Compression delta 0.197554
+Four lanes with all three new drives + boost, 1 sec at 48k: 0.498777 sec
+1716 insertion codes, 20000 permutations, standby/remove, controls, order, 18 Clapton presets, multi-lane and geometry passed.
+
+Factory render comparison: 77 original x 2 channels x 4096 float samples, bit-identical to v0.16.0.
+1a1894df070aafb9af148061aabbc1cec1a2dfec12d848a42115838d7b1b3cd8  -
+All 95 factory presets rendered to 3112960 bytes.
+
+32 application C++ files: printable ASCII only; routing and rack layout wiring checks passed.
+Shared cabinet artwork, legacy asset retention, masking and mouse wiring checks passed.
+Studio room asset, view, live mic gesture and state-mask wiring checks passed.
+Standby, stereo meter/fader and append-only parameter wiring checks passed.
+Pedal photo asset/controls, live standby and shared condenser wiring passed.
+Full-opacity direct photo rendering, artist hierarchy, legacy data path, product name and VST3 identity wiring passed.
+Lane panel assets, full-opacity overview, Bluesbreaker selector and appended state wiring passed.

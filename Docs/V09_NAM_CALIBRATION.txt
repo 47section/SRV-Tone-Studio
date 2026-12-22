@@ -1,0 +1,16 @@
+Reference: user-supplied Fender Super Reverb 1965 NAM (full 8-channel submodel, 48 kHz). Metadata says amp_cab despite CAB FREE filename; native 4x10 used for this trial. Original diagnostic signal, no historical SRV song recording.
+Matched DI/reference diagnostic | 48000 Hz | 48960 samples | 12 windows | 27 candidates
+Native amp 0 cabinet 0 | raw engine latency compensated 16 samples
+Level-matched weighted band RMS error (dB; lower is better)
+Baseline train 2.109 holdout 2.579 gain trim -7.019 dB
+Candidate train 0.980 holdout 2.481 gain trim -9.947 dB
+Suggested manual starting settings (not applied automatically):
+Amp drive: 4.750 (baseline 4.000)
+Master: 7.500 (baseline 6.000)
+Bass: 7.250 (baseline 5.000)
+Middle: 4.250 (baseline 5.000)
+Treble: 5.000 (baseline 5.000)
+Presence: 5.750 (baseline 5.000)
+Refined AB763: On
+Reference gain trim -9.947 dB; apply with output/fader, check headroom.
+Holdout improved; this metric is not wave-shape/phase matching, listening validation or historical song verification.

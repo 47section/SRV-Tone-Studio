@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1212" height="538" viewBox="0 0 1212 538">
+<rect width="100%" height="100%" rx="6" fill="#1b2223"/>
+<defs><marker id="a0" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5Z" fill="#d9b675"/></marker></defs>
+<defs><marker id="a1" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5Z" fill="#8dbec7"/></marker></defs>
+<defs><marker id="a2" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5Z" fill="#8dc6a1"/></marker></defs>
+<defs><marker id="a3" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5Z" fill="#b4a6dc"/></marker></defs>
+<defs><marker id="a4" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5Z" fill="#9cb2ac"/></marker></defs>
+<defs><marker id="a5" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5Z" fill="#b2bcba"/></marker></defs>
+<text x="606.0" y="20" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#d9b675">SIGNAL FLOW</text>
+<text x="606.0" y="40" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#b2bcba">One input, four independent processing chains, independently routed stereo outputs.</text>
+<rect x="46.5" y="49.5" width="171" height="42" rx="5" fill="#242d2e" stroke="#d9b675" stroke-opacity=".75"/>
+<rect x="46" y="53" width="3" height="35" rx="1.5" fill="#d9b675"/>
+<text x="132.0" y="66.62" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Guitar input</text>
+<text x="132.0" y="84.68" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">DI / input channels</text>
+<rect x="242.5" y="49.5" width="171" height="42" rx="5" fill="#242d2e" stroke="#d9b675" stroke-opacity=".75"/>
+<rect x="242" y="53" width="3" height="35" rx="1.5" fill="#d9b675"/>
+<text x="328.0" y="66.62" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Pickup loading</text>
+<text x="328.0" y="84.68" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Impedance + cable</text>
+<line x1="218" y1="70.5" x2="240" y2="70.5" stroke="#d9b675" stroke-width="1.5" marker-end="url(#a0)"/>
+<rect x="438.5" y="49.5" width="171" height="42" rx="5" fill="#242d2e" stroke="#d9b675" stroke-opacity=".75"/>
+<rect x="438" y="53" width="3" height="35" rx="1.5" fill="#d9b675"/>
+<text x="524.0" y="66.62" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Global pedals</text>
+<text x="524.0" y="84.68" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Ordered, optional</text>
+<line x1="414" y1="70.5" x2="436" y2="70.5" stroke="#d9b675" stroke-width="1.5" marker-end="url(#a0)"/>
+<rect x="634.5" y="49.5" width="171" height="42" rx="5" fill="#242d2e" stroke="#d9b675" stroke-opacity=".75"/>
+<rect x="634" y="53" width="3" height="35" rx="1.5" fill="#d9b675"/>
+<text x="720.0" y="66.62" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Parallel split</text>
+<text x="720.0" y="84.68" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Same input to A-D</text>
+<line x1="610" y1="70.5" x2="632" y2="70.5" stroke="#d9b675" stroke-width="1.5" marker-end="url(#a0)"/>
+<line x1="720.0" y1="92" x2="720.0" y2="102" stroke="#9cb2ac" stroke-width="1.5"/>
+<line x1="720.0" y1="102" x2="24" y2="102" stroke="#9cb2ac" stroke-width="1.5"/>
+<line x1="24" y1="102" x2="24" y2="367.0" stroke="#9cb2ac" stroke-width="1.5"/>
+<rect x="46.5" y="115.5" width="170" height="65" rx="5" fill="#344743" stroke="#8dc6a1" stroke-opacity=".75"/>
+<rect x="46" y="119" width="3" height="58" rx="1.5" fill="#8dc6a1"/>
+<text x="131.5" y="140.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#f1eee3">Signal Chain A</text>
+<text x="131.5" y="168.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Independent rig</text>
+<rect x="235.5" y="115.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#9cb2ac" stroke-opacity=".75"/>
+<rect x="235" y="119" width="3" height="58" rx="1.5" fill="#9cb2ac"/>
+<text x="320.5" y="140.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Chain pedals</text>
+<text x="320.5" y="168.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Input trim + ordered pedals</text>
+<line x1="217" y1="148.0" x2="233" y2="148.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="424.5" y="115.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#d9b675" stroke-opacity=".75"/>
+<rect x="424" y="119" width="3" height="58" rx="1.5" fill="#d9b675"/>
+<text x="509.5" y="140.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Amp / NAM</text>
+<text x="509.5" y="168.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Circuit / NAM + EQ</text>
+<line x1="406" y1="148.0" x2="422" y2="148.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="613.5" y="115.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#8dbec7" stroke-opacity=".75"/>
+<rect x="613" y="119" width="3" height="58" rx="1.5" fill="#8dbec7"/>
+<text x="698.5" y="140.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Cab / IR + rotary</text>
+<text x="698.5" y="168.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Stationary + rotor</text>
+<line x1="595" y1="148.0" x2="611" y2="148.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="802.5" y="115.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#b4a6dc" stroke-opacity=".75"/>
+<rect x="802" y="119" width="3" height="58" rx="1.5" fill="#b4a6dc"/>
+<text x="887.5" y="140.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Post-cab effects</text>
+<text x="887.5" y="168.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Ordered FX + output trim</text>
+<line x1="784" y1="148.0" x2="800" y2="148.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="991.5" y="115.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#9cb2ac" stroke-opacity=".75"/>
+<rect x="991" y="119" width="3" height="58" rx="1.5" fill="#9cb2ac"/>
+<text x="1076.5" y="140.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Mixer / routing</text>
+<text x="1076.5" y="168.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Level, align, polarity, pan</text>
+<line x1="973" y1="148.0" x2="989" y2="148.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<line x1="24" y1="148.0" x2="44" y2="148.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<line x1="1162" y1="148.0" x2="1188" y2="148.0" stroke="#8dbec7" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="46.5" y="188.5" width="170" height="65" rx="5" fill="#344743" stroke="#8dc6a1" stroke-opacity=".75"/>
+<rect x="46" y="192" width="3" height="58" rx="1.5" fill="#8dc6a1"/>
+<text x="131.5" y="213.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#f1eee3">Signal Chain B</text>
+<text x="131.5" y="241.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Independent rig</text>
+<rect x="235.5" y="188.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#9cb2ac" stroke-opacity=".75"/>
+<rect x="235" y="192" width="3" height="58" rx="1.5" fill="#9cb2ac"/>
+<text x="320.5" y="213.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Chain pedals</text>
+<text x="320.5" y="241.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Input trim + ordered pedals</text>
+<line x1="217" y1="221.0" x2="233" y2="221.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="424.5" y="188.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#d9b675" stroke-opacity=".75"/>
+<rect x="424" y="192" width="3" height="58" rx="1.5" fill="#d9b675"/>
+<text x="509.5" y="213.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Amp / NAM</text>
+<text x="509.5" y="241.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Circuit / NAM + EQ</text>
+<line x1="406" y1="221.0" x2="422" y2="221.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="613.5" y="188.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#8dbec7" stroke-opacity=".75"/>
+<rect x="613" y="192" width="3" height="58" rx="1.5" fill="#8dbec7"/>
+<text x="698.5" y="213.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Cab / IR + rotary</text>
+<text x="698.5" y="241.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Stationary + rotor</text>
+<line x1="595" y1="221.0" x2="611" y2="221.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="802.5" y="188.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#b4a6dc" stroke-opacity=".75"/>
+<rect x="802" y="192" width="3" height="58" rx="1.5" fill="#b4a6dc"/>
+<text x="887.5" y="213.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Post-cab effects</text>
+<text x="887.5" y="241.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Ordered FX + output trim</text>
+<line x1="784" y1="221.0" x2="800" y2="221.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="991.5" y="188.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#9cb2ac" stroke-opacity=".75"/>
+<rect x="991" y="192" width="3" height="58" rx="1.5" fill="#9cb2ac"/>
+<text x="1076.5" y="213.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Mixer / routing</text>
+<text x="1076.5" y="241.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Level, align, polarity, pan</text>
+<line x1="973" y1="221.0" x2="989" y2="221.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<line x1="24" y1="221.0" x2="44" y2="221.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<line x1="1162" y1="221.0" x2="1188" y2="221.0" stroke="#8dbec7" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="46.5" y="261.5" width="170" height="65" rx="5" fill="#344743" stroke="#8dc6a1" stroke-opacity=".75"/>
+<rect x="46" y="265" width="3" height="58" rx="1.5" fill="#8dc6a1"/>
+<text x="131.5" y="286.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#f1eee3">Signal Chain C</text>
+<text x="131.5" y="314.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Independent rig</text>
+<rect x="235.5" y="261.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#9cb2ac" stroke-opacity=".75"/>
+<rect x="235" y="265" width="3" height="58" rx="1.5" fill="#9cb2ac"/>
+<text x="320.5" y="286.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Chain pedals</text>
+<text x="320.5" y="314.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Input trim + ordered pedals</text>
+<line x1="217" y1="294.0" x2="233" y2="294.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="424.5" y="261.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#d9b675" stroke-opacity=".75"/>
+<rect x="424" y="265" width="3" height="58" rx="1.5" fill="#d9b675"/>
+<text x="509.5" y="286.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Amp / NAM</text>
+<text x="509.5" y="314.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Circuit / NAM + EQ</text>
+<line x1="406" y1="294.0" x2="422" y2="294.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="613.5" y="261.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#8dbec7" stroke-opacity=".75"/>
+<rect x="613" y="265" width="3" height="58" rx="1.5" fill="#8dbec7"/>
+<text x="698.5" y="286.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Cab / IR + rotary</text>
+<text x="698.5" y="314.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Stationary + rotor</text>
+<line x1="595" y1="294.0" x2="611" y2="294.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="802.5" y="261.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#b4a6dc" stroke-opacity=".75"/>
+<rect x="802" y="265" width="3" height="58" rx="1.5" fill="#b4a6dc"/>
+<text x="887.5" y="286.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Post-cab effects</text>
+<text x="887.5" y="314.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Ordered FX + output trim</text>
+<line x1="784" y1="294.0" x2="800" y2="294.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="991.5" y="261.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#9cb2ac" stroke-opacity=".75"/>
+<rect x="991" y="265" width="3" height="58" rx="1.5" fill="#9cb2ac"/>
+<text x="1076.5" y="286.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Mixer / routing</text>
+<text x="1076.5" y="314.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Level, align, polarity, pan</text>
+<line x1="973" y1="294.0" x2="989" y2="294.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<line x1="24" y1="294.0" x2="44" y2="294.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<line x1="1162" y1="294.0" x2="1188" y2="294.0" stroke="#8dbec7" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="46.5" y="334.5" width="170" height="65" rx="5" fill="#344743" stroke="#8dc6a1" stroke-opacity=".75"/>
+<rect x="46" y="338" width="3" height="58" rx="1.5" fill="#8dc6a1"/>
+<text x="131.5" y="359.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#f1eee3">Signal Chain D</text>
+<text x="131.5" y="387.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Independent rig</text>
+<rect x="235.5" y="334.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#9cb2ac" stroke-opacity=".75"/>
+<rect x="235" y="338" width="3" height="58" rx="1.5" fill="#9cb2ac"/>
+<text x="320.5" y="359.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Chain pedals</text>
+<text x="320.5" y="387.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Input trim + ordered pedals</text>
+<line x1="217" y1="367.0" x2="233" y2="367.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="424.5" y="334.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#d9b675" stroke-opacity=".75"/>
+<rect x="424" y="338" width="3" height="58" rx="1.5" fill="#d9b675"/>
+<text x="509.5" y="359.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Amp / NAM</text>
+<text x="509.5" y="387.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Circuit / NAM + EQ</text>
+<line x1="406" y1="367.0" x2="422" y2="367.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="613.5" y="334.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#8dbec7" stroke-opacity=".75"/>
+<rect x="613" y="338" width="3" height="58" rx="1.5" fill="#8dbec7"/>
+<text x="698.5" y="359.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Cab / IR + rotary</text>
+<text x="698.5" y="387.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Stationary + rotor</text>
+<line x1="595" y1="367.0" x2="611" y2="367.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="802.5" y="334.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#b4a6dc" stroke-opacity=".75"/>
+<rect x="802" y="338" width="3" height="58" rx="1.5" fill="#b4a6dc"/>
+<text x="887.5" y="359.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Post-cab effects</text>
+<text x="887.5" y="387.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Ordered FX + output trim</text>
+<line x1="784" y1="367.0" x2="800" y2="367.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<rect x="991.5" y="334.5" width="170" height="65" rx="5" fill="#242d2e" stroke="#9cb2ac" stroke-opacity=".75"/>
+<rect x="991" y="338" width="3" height="58" rx="1.5" fill="#9cb2ac"/>
+<text x="1076.5" y="359.44" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Mixer / routing</text>
+<text x="1076.5" y="387.16" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Level, align, polarity, pan</text>
+<line x1="973" y1="367.0" x2="989" y2="367.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<line x1="24" y1="367.0" x2="44" y2="367.0" stroke="#9cb2ac" stroke-width="1.5" marker-end="url(#a4)"/>
+<line x1="1162" y1="367.0" x2="1188" y2="367.0" stroke="#8dbec7" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="1188" y1="148.0" x2="1188" y2="422" stroke="#8dbec7" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="1188" y1="422" x2="159.5" y2="422" stroke="#8dbec7" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="24.5" y="432.5" width="270" height="48" rx="5" fill="#242d2e" stroke="#8dbec7" stroke-opacity=".75"/>
+<rect x="24" y="436" width="3" height="41" rx="1.5" fill="#8dbec7"/>
+<text x="159.5" y="451.66" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Independent DAW stems</text>
+<text x="159.5" y="472.24" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">One stereo pair per chain (VST3)</text>
+<line x1="159.5" y1="422" x2="159.5" y2="430" stroke="#8dbec7" stroke-width="1.5" marker-end="url(#a1)"/>
+<rect x="321.5" y="432.5" width="270" height="48" rx="5" fill="#242d2e" stroke="#b4a6dc" stroke-opacity=".75"/>
+<rect x="321" y="436" width="3" height="41" rx="1.5" fill="#b4a6dc"/>
+<text x="456.5" y="451.66" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Aux A / B reverb</text>
+<text x="456.5" y="472.24" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Main-routed, post-fader/pan</text>
+<line x1="456.5" y1="422" x2="456.5" y2="430" stroke="#b4a6dc" stroke-width="1.5" marker-end="url(#a3)"/>
+<rect x="618.5" y="432.5" width="270" height="48" rx="5" fill="#242d2e" stroke="#8dc6a1" stroke-opacity=".75"/>
+<rect x="618" y="436" width="3" height="41" rx="1.5" fill="#8dc6a1"/>
+<text x="753.5" y="451.66" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Main stereo sum</text>
+<text x="753.5" y="472.24" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Direct + wet returns</text>
+<line x1="753.5" y1="422" x2="753.5" y2="430" stroke="#8dc6a1" stroke-width="1.5" marker-end="url(#a2)"/>
+<line x1="592" y1="456.5" x2="616" y2="456.5" stroke="#b4a6dc" stroke-width="1.5" marker-end="url(#a3)"/>
+<rect x="915.5" y="432.5" width="270" height="48" rx="5" fill="#242d2e" stroke="#d9b675" stroke-opacity=".75"/>
+<rect x="915" y="436" width="3" height="41" rx="1.5" fill="#d9b675"/>
+<text x="1050.5" y="451.66" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#f1eee3">Main L / R output</text>
+<text x="1050.5" y="472.24" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="10.5" fill="#b9c6c4">Side trims, master, limiter</text>
+<line x1="889" y1="456.5" x2="913" y2="456.5" stroke="#8dc6a1" stroke-width="1.5" marker-end="url(#a2)"/>
+<text x="606.0" y="500" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#b2bcba">Dotted lines: independent routing choices. Aux sends are main-routed only; DAW stems exclude shared returns and master.</text>
+<text x="606.0" y="516" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#b2bcba">Rotary splits before the cab / IR and recombines before the post effects. Full-rig NAM bypasses native cab / rotary.</text>
+<text x="606.0" y="532" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#b2bcba">Optional feedback returns the processed chain to its own input, before mixer/aux routing (feedback review pending).</text>
+</svg>

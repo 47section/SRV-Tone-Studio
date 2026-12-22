@@ -1,0 +1,77 @@
+Vintage Blues Tone Studio v0.21.4 portable tests
+PASS audit_pedal_migration_v019
+PASS test_amp_panel
+PASS test_cab_photo
+PASS test_circuits
+PASS test_engine
+PASS test_native
+PASS test_rig
+PASS test_signal_flow
+PASS test_studio_room
+PASS test_ui_layout
+PASS test_v010
+PASS test_v0131
+PASS test_v014
+PASS test_v015
+PASS test_v016
+PASS test_v017
+PASS test_v0171
+PASS test_v018
+PASS test_v0181
+PASS test_v019
+PASS test_v020
+PASS test_v0202
+PASS test_v0203
+PASS test_v0204
+PASS test_v021
+PASS test_v0211
+PASS test_v0212
+PASS test_v0213
+PASS test_v0214
+PASS test_v05
+PASS test_v06
+PASS test_v061
+PASS test_v07
+PASS test_v08
+PASS test_v09
+PASS test_v091
+
+Source audits:
+=== Tests/audit_branding.py
+v0.21.4 branding, identity, header bounds, state paths, Windows scripts and CI paths passed.
+=== Tests/audit_native_source.py
+Native entry, shared DSP/editor, device lifecycle, mute, session files, disabled DAW stems and Windows build wiring passed.
+=== Tests/audit_ui_text.py
+40 application C++ files: printable ASCII only; routing and rack layout wiring checks passed.
+Shared cabinet artwork, legacy asset retention, masking and mouse wiring checks passed.
+Studio room asset, view, live mic gesture and state-mask wiring checks passed.
+Standby, stereo meter/fader and append-only parameter wiring checks passed.
+Pedal photo asset/controls, live standby and shared condenser wiring passed.
+Full-opacity direct photo rendering, artist hierarchy, legacy data path, product name and VST3 identity wiring passed.
+Lane panel assets, full-opacity overview, Bluesbreaker selector and appended state wiring passed.
+v0.17.1: changed-only model menu sync, popup guard, full-rig NAM guard, appended parameters and 4x12 artwork passed.
+v0.18: vintage amplifier and cabinet menus, append-only variant IDs and all six cabinet sprites verified.
+v0.19.0: seven distinct embedded panel assets, archive selection and original program IDs verified.
+v0.20.0: original engine compatibility, Signal Chain labels, no pedalboard selector or artwork, rotary telemetry and amplifier images verified.
+v0.20.1: nine unbroken photo shell assets, original panel preservation, fifth Mixer subtab, routing topology and rotary masks passed.
+v0.20.2: NAM tone binding and defaults, generic faceplate, normalized panel placement, and independent rotary atlas binding passed.
+v0.20.4: original photo atlas dimensions, independent source-phase lookup, lazy decode, fitted MIC geometry and refresh wiring passed.
+=== Tests/audit_v0211_source.py
+NAM loader-only, switch bank, append-only IDs, direct variant install and native default-ASIO source checks passed.
+=== Tests/audit_v0212_source.py
+Standalone and VST3 packaging, AB763 activation, retained binding, mic-only rotary guides, embedded artwork and append-only IDs passed.
+=== Tests/audit_v0213_source.py
+Shared image registration, RGBA shell encoding and SHA-256, live panel sizing, both build targets and v0.21.3 test wiring passed.
+=== Tests/audit_v0214_source.py
+v0.21.4: registered cabinet art/dimensions/hashes, append-only automation, shared both-target wiring, animated rotary art, independent draggable mic gestures and controls passed.
+=== Tests/audit_v021_framework.py
+v0.21.0 startup/display wiring, selection/restore paths, playable Hendrix bank, 20 reference records and 25 playable song plans passed.
+
+68 independent microphone audio comparisons across four rates; original/bypass/shared compatibility; 75 rotary drag inverses; unique circuit IDs.
+14250 projected mic poses, 85500 relative drag/clamp checks, 64 independent parameter IDs and 1066 editor layouts passed.
+
+e41c7aff56e81dc0d5358579f2bd0a22fe32aa3808ca504366c0156198d05d51  ../validation_v0214/factory.raw
+e41c7aff56e81dc0d5358579f2bd0a22fe32aa3808ca504366c0156198d05d51  ../validation_v0213/factory.final.raw
+Factory raw buffers identical:
+YES
+Windows JUCE binaries not compiled or tested in this environment.

@@ -1,0 +1,11 @@
+Benchmark v0.9.0
+mode=0 cpu_s=1.0597 cpu_pct=26.4928 wall_s=1.0598 median_ms=1.1165 p95_ms=2.6785 max_ms=48.1433 late=2 checksum=5.3966
+mode=1 cpu_s=2.1383 cpu_pct=53.4566 wall_s=2.1880 median_ms=2.3007 p95_ms=4.6397 max_ms=62.3618 late=30 checksum=6.1117
+mode=2 cpu_s=1.0903 cpu_pct=27.2572 wall_s=1.0982 median_ms=1.2392 p95_ms=2.3216 max_ms=18.3082 late=9 checksum=0.3446
+mode=3 cpu_s=3.7036 cpu_pct=92.5910 wall_s=3.7608 median_ms=4.2353 p95_ms=7.4396 max_ms=77.1461 late=168 checksum=6.1117
+
+Benchmark v0.9.1
+mode=0 cpu_s=0.8285 cpu_pct=20.7136 wall_s=0.8345 median_ms=1.0374 p95_ms=1.2508 max_ms=10.5676 late=4 checksum=5.3966
+mode=1 cpu_s=1.7593 cpu_pct=43.9820 wall_s=1.7782 median_ms=2.2003 p95_ms=2.6686 max_ms=26.3971 late=5 checksum=6.1117
+mode=2 cpu_s=0.9463 cpu_pct=23.6573 wall_s=0.9466 median_ms=1.2600 p95_ms=1.3057 max_ms=1.4530 late=0 checksum=0.3446
+mode=3 cpu_s=3.1352 cpu_pct=78.3807 wall_s=3.1692 median_ms=4.0549 p95_ms=4.2371 max_ms=40.5520 late=16 checksum=6.1117

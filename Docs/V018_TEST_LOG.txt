@@ -1,0 +1,77 @@
+Blues Tone Studio v0.18.0 — GNU C++ 14.2.0 standalone checks
+test_v010 0
+test_v091 0
+test_v016 0
+test_v05 0
+test_v014 0
+test_v06 0
+test_v017 0
+test_v07 0
+test_studio_room 0
+test_v061 0
+test_cab_photo 0
+test_amp_panel 0
+test_v0131 0
+test_v09 0
+test_ui_layout 0
+test_v0171 0
+test_v015 0
+test_rig 0
+test_circuits 0
+test_engine 0
+test_v08 0
+test_v018 0 (new suite, final rerun)
+Factory comparison:
+95 existing identical
+Canonical render byte counts:
+3112960 ../validation_v0171/factory.raw
+3670016 ../validation_v018/factory.raw
+6782976 total
+
+44100 JTM45/100 KT66 RMS 0.0504714
+44100 Champ 5F1 RMS 0.0185445
+44100 HD-130 Reverb RMS 0.0793247
+44100 AC30 Top Boost RMS 0.0376069
+44100 Dual Showman Reverb RMS 0.0387061
+44100 Super Lead 100 EL34 RMS 0.0600817
+44100 Blackface / Silverface Champ RMS 0.00560879
+48000 JTM45/100 KT66 RMS 0.0507206
+48000 Champ 5F1 RMS 0.01867
+48000 HD-130 Reverb RMS 0.0797199
+48000 AC30 Top Boost RMS 0.0376695
+48000 Dual Showman Reverb RMS 0.0387533
+48000 Super Lead 100 EL34 RMS 0.0601213
+48000 Blackface / Silverface Champ RMS 0.00562422
+96000 JTM45/100 KT66 RMS 0.0513789
+96000 Champ 5F1 RMS 0.0188699
+96000 HD-130 Reverb RMS 0.0805593
+96000 AC30 Top Boost RMS 0.0380506
+96000 Dual Showman Reverb RMS 0.0389492
+96000 Super Lead 100 EL34 RMS 0.0606391
+96000 Blackface / Silverface Champ RMS 0.00565265
+192000 JTM45/100 KT66 RMS 0.0513958
+192000 Champ 5F1 RMS 0.0189979
+192000 HD-130 Reverb RMS 0.0803302
+192000 AC30 Top Boost RMS 0.0382981
+192000 Dual Showman Reverb RMS 0.0389133
+192000 Super Lead 100 EL34 RMS 0.0604935
+192000 Blackface / Silverface Champ RMS 0.00561176
+JTM45/100 KT66 settled silence peak 2.52234e-44
+Champ 5F1 settled silence peak 2.52234e-44
+HD-130 Reverb settled silence peak 0
+AC30 Top Boost settled silence peak 2.52234e-44
+Dual Showman Reverb settled silence peak 0
+Super Lead 100 EL34 settled silence peak 2.52234e-44
+Blackface / Silverface Champ settled silence peak 2.52234e-44
+Four modern lanes, 1 second at 48 kHz: 0.335647 s; RMS 0.0357073
+Vintage amp/cab, isolated variants, duplicate bypass, rotary mix/ramp/stereo and new program tests passed.
+
+34 application C++ files: printable ASCII only; routing and rack layout wiring checks passed.
+Shared cabinet artwork, legacy asset retention, masking and mouse wiring checks passed.
+Studio room asset, view, live mic gesture and state-mask wiring checks passed.
+Standby, stereo meter/fader and append-only parameter wiring checks passed.
+Pedal photo asset/controls, live standby and shared condenser wiring passed.
+Full-opacity direct photo rendering, artist hierarchy, legacy data path, product name and VST3 identity wiring passed.
+Lane panel assets, full-opacity overview, Bluesbreaker selector and appended state wiring passed.
+v0.17.1: changed-only model menu sync, popup guard, full-rig NAM guard, appended parameters and 4x12 artwork passed.
+v0.18: vintage amplifier and cabinet menus, append-only variant IDs and all six cabinet sprites verified.

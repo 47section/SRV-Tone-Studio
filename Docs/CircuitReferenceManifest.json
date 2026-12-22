@@ -1,0 +1,569 @@
+{
+  "schema_version": 1,
+  "release": "0.21.1",
+  "scope": "Prototype runtime model references plus planned targets. Implemented models are circuit-informed engineering approximations, not verified exact model matches. Existing models and presets are preserved.",
+  "acceptance_gate": [
+    "legible revision-specific drawing and rights-cleared reference",
+    "verified component/netlist and modeling boundary",
+    "bench/SPICE and hardware conformance with measured deviations",
+    "sample-rate, aliasing, CPU and four-chain stress tests",
+    "prior state/ID/132 factory regression",
+    "Windows standalone and VST3 acceptance"
+  ],
+  "sources": {
+    "marshall_1970": {
+      "url": "https://schematicheaven.net/marshallamps/jmp_superlead_100w_1959.pdf#page=3",
+      "kind": "original service drawing archive",
+      "identity": "Unicord 1959 July 1970 70-6-11 B"
+    },
+    "mopop_1969": {
+      "url": "https://mopop.emuseum.com/objects/100504/marshall-super-lead-amplifier-formerly-owned-by-jimi-hendrix",
+      "kind": "museum artifact",
+      "identity": "MoPOP object 2001.311.4; Hendrix 1969 Super Lead"
+    },
+    "marshall_history": {
+      "url": "https://roef.folk.ntnu.no/JTM100.htm",
+      "kind": "secondary revision history",
+      "identity": "1965\u20131967 Marshall Super 100 revision comparison"
+    },
+    "kramer": {
+      "url": "https://ca.billboard.com/fyi/conversation-eddie-kramer",
+      "kind": "firsthand engineer interview",
+      "identity": "Fender Showman long-jam recollection; cabinet details uncertain"
+    },
+    "celestion_h55": {
+      "url": "https://celestion.com/product/heritage-series-g12h55/",
+      "kind": "manufacturer modern reference data",
+      "identity": "Heritage G12H(55), modern proxy data"
+    },
+    "celestion_m75": {
+      "url": "https://celestion.com/product/heritage-series-g12m/",
+      "kind": "manufacturer modern reference data",
+      "identity": "Heritage G12M (20W, 75Hz)"
+    },
+    "celestion_hendrix": {
+      "url": "https://celestion.com/our-news/celestion-debuts-the-heritage-g12h-55hz-impulse-responses/",
+      "kind": "manufacturer historical account",
+      "identity": "G12H 55 Hz and Hendrix"
+    },
+    "fuzz_ge": {
+      "url": "https://electrosmash.mas-effects.com/germanium-fuzz",
+      "kind": "secondary engineering analysis",
+      "identity": "Germanium Fuzz Face transistor bias"
+    },
+    "fuzz_si": {
+      "url": "https://www.jimdunlop.com/jimi-hendrix-fuzz-face-distortion/",
+      "kind": "manufacturer modern recreation",
+      "identity": "BC108 silicon Fuzz Face reference"
+    },
+    "mayer_history": {
+      "url": "https://www.roger-mayer.co.uk/history.htm",
+      "kind": "inventor firsthand account",
+      "identity": "Octavia used on Purple Haze solo"
+    },
+    "mayer_octavia": {
+      "url": "https://www.roger-mayer.co.uk/vision_octavia.htm",
+      "kind": "inventor historical account",
+      "identity": "Octavia evolution; modern version is not original circuit"
+    },
+    "vox_v846": {
+      "url": "https://www.voxshowroom.com/ct/schematics/V846.pdf#page=1",
+      "kind": "service drawing archive",
+      "identity": "V846 schematic"
+    },
+    "vox_halo": {
+      "url": "https://voxshowroom.com/us/misc/V846_Vintage.html",
+      "kind": "technical historical account",
+      "identity": "Vintage inductor variations"
+    },
+    "vibe": {
+      "url": "https://catalinbread.com/blogs/catalinbread-cabinet/shin-ei-uni-vibe",
+      "kind": "secondary technical analysis",
+      "identity": "Four optical phase stages"
+    },
+    "woodstock": {
+      "url": "https://www.groundguitar.com/tone-breakdown/jimi-hendrix-woodstock-gear/",
+      "kind": "secondary gear analysis",
+      "identity": "Woodstock effects and amp context"
+    },
+    "gypsys": {
+      "url": "https://www.jimihendrix.com/music/band-gypsys/",
+      "kind": "official discography",
+      "identity": "Band of Gypsys release and live recordings"
+    },
+    "filmo_bulletin": {
+      "url": "https://www.film-tech.com/warehouse/manuals/BHSERVSCHE.pdf#page=6",
+      "kind": "manufacturer service bulletin",
+      "identity": "A-59-31, B&H #08855 15W 385"
+    },
+    "filmo_manual": {
+      "url": "https://www.film-tech.com/warehouse/manuals/BH384385398399.pdf#page=32",
+      "kind": "manufacturer service manual archive",
+      "identity": "384/385/398/399 manual; verify 385 M1 drawing scan"
+    },
+    "filmo_wiring": {
+      "url": "https://phsc.ca/repair/Bell-Howell/bh_projector_filmosound-wiring_diagram.pdf#page=144",
+      "kind": "manufacturer drawing archive",
+      "identity": "385 M1 wiring diagram; confirm date and legibility"
+    },
+    "filmo_example": {
+      "url": "https://www.gbase.com/gear/bell-howell-filmosound-385-projector-amplifier-1955",
+      "kind": "secondary surviving conversion example",
+      "identity": "5879, 2x12AX7, 2x6V6GT, 5Y3GT conversion"
+    },
+    "silvertone_original": {
+      "url": "https://el34world.com/charts/Schematics/Files/Silvertone/Silvertone.pdf#page=7",
+      "kind": "original Sears drawing archive",
+      "identity": "1484 chassis 185.11040"
+    },
+    "silvertone_corrected": {
+      "url": "https://www.silvertoneworld.net/amplifiers/1484/1484_schematic.html",
+      "kind": "corrected drawing documentation",
+      "identity": "1484 11040 corrections, reconcile with original"
+    },
+    "silvertone_speaker": {
+      "url": "https://2kool4skool.com/guitar-bass/amplifiers/electric-guitar-amplifiers/guitar-amplifier-heads/tube-guitar-amplifier-heads/1963-silvertone-1484-twin-twelve-tube-amplifier-head-and-2x12-cab-with-original-jensen-c12q-c7506-2-speakers/",
+      "kind": "secondary surviving cabinet example",
+      "identity": "Pair vintage Jensen C12Q drivers"
+    },
+    "fuzz_si_schematic": {
+      "url": "https://beavisaudio.com/beavisboard/projects/bbp_FuzzFace_Rev1_1.pdf#page=1",
+      "kind": "secondary circuit reference",
+      "identity": "NPN silicon two-transistor circuit nominal 33k/8.2k"
+    }
+  },
+  "references": [
+    {
+      "id": "amp.superlead_1969",
+      "kind": "amp",
+      "name": "Marshall 1959 Super Lead 100 EL34",
+      "reference_variant": "1968\u201370 split cathode; July 1970 drawing as reference, verify 1969 revision",
+      "target_release": "0.21.1",
+      "existing_baseline": "srv::vintage::SuperLead",
+      "source_ids": [
+        "marshall_1970",
+        "mopop_1969"
+      ],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "not_started",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "hendrixAmp=3",
+      "known_uncertainty": "Transformer, filter and feedback variants; exact 1969 head values unverified",
+      "enabled": true,
+      "implementation_status": "prototype_circuit_informed_not_hardware_validated"
+    },
+    {
+      "id": "amp.jtm45_100_1966",
+      "kind": "amp",
+      "name": "Marshall JTM45/100 KT66",
+      "reference_variant": "1966 single-output-transformer revision",
+      "target_release": "0.21.1",
+      "existing_baseline": "srv::vintage::Jtm100",
+      "source_ids": [
+        "marshall_history"
+      ],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "not_started",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "hendrixAmp=1",
+      "known_uncertainty": "Obtain dated reference drawing; confirm shared cathode, rectification and transformer",
+      "enabled": true,
+      "implementation_status": "prototype_circuit_informed_not_hardware_validated"
+    },
+    {
+      "id": "amp.blackflag_1967",
+      "kind": "amp",
+      "name": "Marshall JTM100 Black Flag EL34",
+      "reference_variant": "1967 shared-cathode transitional revision",
+      "target_release": "0.21.1",
+      "existing_baseline": null,
+      "source_ids": [
+        "marshall_history"
+      ],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "not_started",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "hendrixAmp=2",
+      "known_uncertainty": "Early/late mixer resistors and transformer variants need source freeze",
+      "enabled": true,
+      "implementation_status": "prototype_circuit_informed_not_hardware_validated"
+    },
+    {
+      "id": "amp.showman_ab763",
+      "kind": "amp",
+      "name": "Fender Showman / Dual Showman AB763",
+      "reference_variant": "Blackface non-reverb, separate from current Dual Showman Reverb",
+      "target_release": "0.21.1",
+      "existing_baseline": "srv::vintage::DualShowman (reverb model, distinct)",
+      "source_ids": [
+        "kramer"
+      ],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "not_started",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "hendrixAmp=4",
+      "known_uncertainty": "Acquire and identify non-reverb schematic; exact long-jam cabinet unresolved",
+      "enabled": true,
+      "implementation_status": "prototype_circuit_informed_not_hardware_validated"
+    },
+    {
+      "id": "amp.twin_reference",
+      "kind": "amp",
+      "name": "Blackface Twin Reverb",
+      "reference_variant": "Existing clean interpretation, verify specific revision",
+      "target_release": "0.21.3",
+      "existing_baseline": "Blackface Twin",
+      "source_ids": [],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "reused_existing_model_not_fully_audited",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "ampModel=6, ampCircuit=1",
+      "known_uncertainty": "No exact Hendrix track attribution; existing tone preserved",
+      "enabled": true
+    },
+    {
+      "id": "amp.filmosound_385_08855",
+      "kind": "amp",
+      "name": "Bell & Howell Filmosound 385",
+      "reference_variant": "US 08855 15W M1 6V6GT, not 179 or EL84",
+      "target_release": "0.21.2",
+      "existing_baseline": null,
+      "source_ids": [
+        "filmo_bulletin",
+        "filmo_manual",
+        "filmo_wiring",
+        "filmo_example"
+      ],
+      "source_status": "schematic_reviewed_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "reduced_order_model_not_full_component_match",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "midCenturyAmp=1",
+      "known_uncertainty": "Confirm schematic, pentode/ganged tone network and exciter separation; guitar input adaptation and transformer",
+      "enabled": true
+    },
+    {
+      "id": "amp.silvertone_1484_11040",
+      "kind": "amp",
+      "name": "Sears Silvertone Twin Twelve 1484",
+      "reference_variant": "Chassis 185.11040; 6L6GC pair",
+      "target_release": "0.21.2",
+      "existing_baseline": null,
+      "source_ids": [
+        "silvertone_original",
+        "silvertone_corrected"
+      ],
+      "source_status": "schematic_reviewed_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "reduced_order_model_not_full_component_match",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "midCenturyAmp=2",
+      "known_uncertainty": "Reconcile original errors, reverb transducer and tremolo; measure rails and load",
+      "enabled": true
+    },
+    {
+      "id": "cab.h55_straight",
+      "kind": "cabinet",
+      "name": "British 4x12 G12H 55 Hz straight",
+      "reference_variant": "Closed straight baffle, 30W per driver modern reference",
+      "target_release": "0.21.1",
+      "existing_baseline": "British 4x12 generic",
+      "source_ids": [
+        "celestion_h55",
+        "celestion_hendrix"
+      ],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "not_started",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "hendrixCabA/B=1",
+      "known_uncertainty": "Rights-cleared vintage IR and reactive load needed",
+      "enabled": true,
+      "implementation_status": "prototype_circuit_informed_not_hardware_validated"
+    },
+    {
+      "id": "cab.h55_angled",
+      "kind": "cabinet",
+      "name": "British 4x12 G12H 55 Hz angled",
+      "reference_variant": "Closed angled baffle",
+      "target_release": "0.21.1",
+      "existing_baseline": null,
+      "source_ids": [
+        "celestion_h55",
+        "celestion_hendrix"
+      ],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "not_started",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "hendrixCabA/B=2",
+      "known_uncertainty": "Distinct baffle/IR and speaker positions; no assumed same response",
+      "enabled": true,
+      "implementation_status": "prototype_circuit_informed_not_hardware_validated"
+    },
+    {
+      "id": "cab.m75_early",
+      "kind": "cabinet",
+      "name": "British 4x12 G12M 75 Hz",
+      "reference_variant": "Early 20W reference; 25W variant separate",
+      "target_release": "0.21.1",
+      "existing_baseline": "British 4x12 Greenback approximation",
+      "source_ids": [
+        "celestion_m75"
+      ],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "not_started",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "hendrixCabA/B=3",
+      "known_uncertainty": "Vintage cone and cabinet measurements needed",
+      "enabled": true,
+      "implementation_status": "prototype_circuit_informed_not_hardware_validated"
+    },
+    {
+      "id": "cab.jbl_d130f_2x15",
+      "kind": "cabinet",
+      "name": "American JBL D130F 2x15",
+      "reference_variant": "Candidate period configuration, not identified session cabinet",
+      "target_release": "0.21.1",
+      "existing_baseline": "JBL 2x15 approximate model",
+      "source_ids": [
+        "kramer"
+      ],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "not_started",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "hendrixCabA/B=4",
+      "known_uncertainty": "Identify actual enclosure, reference impedance and IR",
+      "enabled": true,
+      "implementation_status": "prototype_circuit_informed_not_hardware_validated"
+    },
+    {
+      "id": "cab.twin_2x12",
+      "kind": "cabinet",
+      "name": "American 2x12 Twin reference",
+      "reference_variant": "Period Jensen speaker pairing to be verified",
+      "target_release": "0.21.1",
+      "existing_baseline": "American 2x12",
+      "source_ids": [],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "not_started",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "hendrixCabA/B=5",
+      "known_uncertainty": "Verify original speaker revision before claiming match",
+      "enabled": true,
+      "implementation_status": "prototype_circuit_informed_not_hardware_validated"
+    },
+    {
+      "id": "cab.silvertone_c12q",
+      "kind": "cabinet",
+      "name": "Silvertone Twin Twelve Jensen C12Q 2x12",
+      "reference_variant": "Two 8 ohm original-style ceramic speakers; enclosure to verify",
+      "target_release": "0.21.2",
+      "existing_baseline": null,
+      "source_ids": [
+        "silvertone_original",
+        "silvertone_speaker"
+      ],
+      "source_status": "schematic_reviewed_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "reduced_order_model_not_full_component_match",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "midCenturyCabA/B=2",
+      "known_uncertainty": "Confirm rear/baffle and wiring; rights-cleared reference",
+      "enabled": true
+    },
+    {
+      "id": "cab.filmo_p12q",
+      "kind": "cabinet",
+      "name": "Filmosound conversion P12Q open-back 1x12",
+      "reference_variant": "Proposed guitar conversion pairing, not original projector equipment",
+      "target_release": "0.21.2",
+      "existing_baseline": null,
+      "source_ids": [
+        "filmo_example"
+      ],
+      "source_status": "schematic_reviewed_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "reduced_order_model_not_full_component_match",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "midCenturyCabA/B=1",
+      "known_uncertainty": "Measure selected conversion cabinet and impedance",
+      "enabled": true
+    },
+    {
+      "id": "pedal.fuzz_ge",
+      "kind": "pedal",
+      "name": "Fuzz Face germanium",
+      "reference_variant": "PNP two-transistor 1966\u201367 NKT275-type target",
+      "target_release": "0.21.3",
+      "existing_baseline": "Fuzz Face Ge",
+      "source_ids": [
+        "fuzz_ge"
+      ],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "reused_existing_model_not_fully_audited",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "fuzzCircuit=1",
+      "known_uncertainty": "Reference bias, pickup loading, leakage, gain spread",
+      "enabled": true
+    },
+    {
+      "id": "pedal.fuzz_si",
+      "kind": "pedal",
+      "name": "Fuzz Face silicon BC108",
+      "reference_variant": "NPN two-transistor late-1960s reference",
+      "target_release": "0.21.1",
+      "existing_baseline": "Silicon fuzz (generic)",
+      "source_ids": [
+        "fuzz_si",
+        "fuzz_si_schematic"
+      ],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "not_started",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "siCircuit / copy_siCircuit=1",
+      "known_uncertainty": "Acquire original schematic, verify bias and guitar interaction",
+      "enabled": true,
+      "implementation_status": "prototype_circuit_informed_not_hardware_validated"
+    },
+    {
+      "id": "pedal.octavia_1967",
+      "kind": "pedal",
+      "name": "Roger Mayer early Octavia",
+      "reference_variant": "Transformer-based octave rectifier; original topology to verify",
+      "target_release": "0.21.1",
+      "existing_baseline": "Octave fuzz (generic)",
+      "source_ids": [
+        "mayer_history",
+        "mayer_octavia"
+      ],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "not_started",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "octCircuit / copy_octCircuit=1",
+      "known_uncertainty": "Prototype component values, transformer data and circuit trace need evidence",
+      "enabled": true,
+      "implementation_status": "prototype_circuit_informed_not_hardware_validated"
+    },
+    {
+      "id": "pedal.vox_v846",
+      "kind": "pedal",
+      "name": "Vox Clyde McCoy / V846",
+      "reference_variant": "Vintage inductor, 2-transistor reference",
+      "target_release": "0.21.3",
+      "existing_baseline": "Clyde McCoy/V846 choices",
+      "source_ids": [
+        "vox_v846",
+        "vox_halo"
+      ],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "reused_existing_model_not_fully_audited",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "wahCircuit=2",
+      "known_uncertainty": "Inductor Q, pot taper, transistor bias, fuzz loading",
+      "enabled": true
+    },
+    {
+      "id": "pedal.univibe_1969",
+      "kind": "pedal",
+      "name": "Shin-ei / Univox Uni-Vibe",
+      "reference_variant": "1969 lamp/photocell four unequal phase stages",
+      "target_release": "0.21.1",
+      "existing_baseline": null,
+      "source_ids": [
+        "vibe",
+        "woodstock"
+      ],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "not_started",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "vibeOn=1 (fixed post-pedal, preamp placement)",
+      "known_uncertainty": "Acquire traced vintage circuit, lamp and LDR curves",
+      "enabled": true,
+      "implementation_status": "prototype_circuit_informed_not_hardware_validated"
+    },
+    {
+      "id": "fx.studio_ambience",
+      "kind": "effect",
+      "name": "Period room, tape and rotary",
+      "reference_variant": "Recording effect approximation, not circuit identification",
+      "target_release": "0.21.3",
+      "existing_baseline": "Existing rack effects / rotary",
+      "source_ids": [
+        "kramer"
+      ],
+      "source_status": "identified_not_frozen",
+      "schematic_sha256": null,
+      "component_audit": "reused_existing_model_not_fully_audited",
+      "measurement_status": "not_started",
+      "hardware_match": "not_established",
+      "runtime_id": "reverbOn=1, spaceType=3 or 4; delayOn as requested",
+      "known_uncertainty": "Identify track-specific effects without claiming unknown exact gear",
+      "enabled": true
+    }
+  ],
+  "artwork": [
+    {
+      "id": "art.filmo_385",
+      "target": "amp.filmosound_385_08855",
+      "reference": "User-supplied exposed tube chassis and two-pot panel",
+      "status": "integrated",
+      "asset_hash": "f7ae5bbe4daba9bd6855a5b1c5af1ac42369382f2437729a66b276051a93ada2",
+      "runtime_asset": "Assets/Amp/filmosound385.png",
+      "shell_asset": "Assets/Amp/HeadShells/filmosound385_shell.png",
+      "shell_sha256": "67a386746ae3b1604a8009b69f573c11f3185bdc705ef1a15f889081738f1a54",
+      "shell_status": "transparent revised chassis, compact independently interactive panel (v0.21.4)"
+    },
+    {
+      "id": "art.silvertone_1484",
+      "target": "amp.silvertone_1484_11040",
+      "reference": "User-supplied gray fabric head and close-up faceplate",
+      "status": "integrated",
+      "asset_hash": "f0dbc6a151193e4e611d89396e5f2541737c1275a0895b4f267c95dd530dc06b",
+      "runtime_asset": "Assets/Amp/silvertone1484.png",
+      "shell_asset": "Assets/Amp/HeadShells/silvertone1484_shell.png",
+      "shell_sha256": "11b78afadeb266c5e4b0c1f6861d45d44cbfca7033796a1cdd28892c7d4d9a8f",
+      "shell_status": "isolated transparent artwork, corrected faceplate geometry (v0.21.3)"
+    },
+    {
+      "id": "art.hendrix_cabs",
+      "target": "cab.h55_straight",
+      "reference": "New period speaker-specific artwork required for straight and angled cabinets",
+      "status": "planned_not_integrated",
+      "asset_hash": null,
+      "runtime_asset": null
+    }
+  ]
+}

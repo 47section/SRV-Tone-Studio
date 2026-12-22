@@ -1,0 +1,40 @@
+v0.17.1 portable C++17 verification
+Compile: g++ -std=c++17 -O2 -I DSP
+test_cab_photo=0
+test_amp_panel=0
+test_studio_room=0
+test_ui_layout=0
+test_circuits=0
+test_engine=0
+test_rig=0
+test_v010=0
+test_v014=0
+test_v015=0
+test_v0131=0
+test_v017=0
+test_v016=0
+test_v05=0
+test_v06=0
+test_v061=0
+test_v07=0
+test_v08=0
+test_v09=0
+test_v091=0
+v0171_rerun=0
+Factory regression:
+FACTORY_BIT_IDENTICAL
+New test:
+44100 Hz idle noise 0.000198563 -> 0
+48000 Hz idle noise 0.000197262 -> 0
+96000 Hz idle noise 0.000191916 -> 0
+192000 Hz idle noise 0.00019024 -> 0
+26-device exact ordering, independent TS808 stack, standby/remove, all-lane idle suppression and layout passed
+Lane A baseline exact silence isolation:
+Riviera Paradise / Clean
+Lane A enabled 1 amp 6 circuit 1 SSS 0 BB 0
+Lane B enabled 1 amp 5 circuit 0 SSS 0 BB 0
+Lane C enabled 0 amp 0 circuit 0 SSS 0 BB 0
+Lane D enabled 0 amp 0 circuit 0 SSS 0 BB 0
+Lane A peak per second: 0.106558 3.79265e-05 1.12901e-06 2.33503e-08 7.28246e-10
+Lane B peak per second: 0 0 0 0 0
+All 21 portable suites passed after correction of the new test helper name. Native Windows/JUCE untested.

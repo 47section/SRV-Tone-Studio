@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "artist": "Jimi Hendrix",
+  "target_release": "0.21.3",
+  "scope": "25 playable, independently authored tonal estimates, appended after the 132 preserved programs. Evidence labels remain unchanged; no track-exact claims.",
+  "presets": [
+    {
+      "plan_id": "hendrix.purple_haze_rhythm",
+      "title": "Purple Haze - rhythm",
+      "era": "Are You Experienced",
+      "amp_reference": "amp.jtm45_100_1966",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [
+        "pedal.fuzz_ge"
+      ],
+      "evidence": "P",
+      "status": "implemented_tone_estimate",
+      "program_id": 133,
+      "enabled": true,
+      "program_index": 132
+    },
+    {
+      "plan_id": "hendrix.purple_haze_lead",
+      "title": "Purple Haze - octave lead",
+      "era": "Are You Experienced",
+      "amp_reference": "amp.jtm45_100_1966",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [
+        "pedal.fuzz_ge",
+        "pedal.octavia_1967"
+      ],
+      "evidence": "D: Octavia only; remainder proposed",
+      "status": "implemented_tone_estimate",
+      "program_id": 134,
+      "enabled": true,
+      "program_index": 133
+    },
+    {
+      "plan_id": "hendrix.fire_rhythm",
+      "title": "Fire - rhythm",
+      "era": "Are You Experienced",
+      "amp_reference": "amp.jtm45_100_1966",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [
+        "pedal.fuzz_ge"
+      ],
+      "evidence": "P",
+      "status": "implemented_tone_estimate",
+      "program_id": 135,
+      "enabled": true,
+      "program_index": 134
+    },
+    {
+      "plan_id": "hendrix.fire_lead",
+      "title": "Fire - lead",
+      "era": "Are You Experienced",
+      "amp_reference": "amp.jtm45_100_1966",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [
+        "pedal.fuzz_ge",
+        "pedal.octavia_1967"
+      ],
+      "evidence": "D: Octavia association only",
+      "status": "implemented_tone_estimate",
+      "program_id": 136,
+      "enabled": true,
+      "program_index": 135
+    },
+    {
+      "plan_id": "hendrix.foxey_lady",
+      "title": "Foxey Lady",
+      "era": "Are You Experienced",
+      "amp_reference": "amp.jtm45_100_1966",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [
+        "pedal.fuzz_ge"
+      ],
+      "evidence": "P",
+      "status": "implemented_tone_estimate",
+      "program_id": 137,
+      "enabled": true,
+      "program_index": 136
+    },
+    {
+      "plan_id": "hendrix.hey_joe",
+      "title": "Hey Joe - clean/lead",
+      "era": "Are You Experienced",
+      "amp_reference": "amp.jtm45_100_1966",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [],
+      "evidence": "P; fuzz optional",
+      "status": "implemented_tone_estimate",
+      "program_id": 138,
+      "enabled": true,
+      "program_index": 137
+    },
+    {
+      "plan_id": "hendrix.red_house",
+      "title": "Red House",
+      "era": "Are You Experienced",
+      "amp_reference": "amp.jtm45_100_1966",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [],
+      "evidence": "E",
+      "status": "implemented_tone_estimate",
+      "program_id": 139,
+      "enabled": true,
+      "program_index": 138
+    },
+    {
+      "plan_id": "hendrix.manic_depression",
+      "title": "Manic Depression",
+      "era": "Are You Experienced",
+      "amp_reference": "amp.jtm45_100_1966",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [
+        "pedal.fuzz_ge"
+      ],
+      "evidence": "P",
+      "status": "implemented_tone_estimate",
+      "program_id": 140,
+      "enabled": true,
+      "program_index": 139
+    },
+    {
+      "plan_id": "hendrix.wind_cries_mary",
+      "title": "The Wind Cries Mary",
+      "era": "Are You Experienced",
+      "amp_reference": "amp.jtm45_100_1966",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [],
+      "evidence": "E",
+      "status": "implemented_tone_estimate",
+      "program_id": 141,
+      "enabled": true,
+      "program_index": 140
+    },
+    {
+      "plan_id": "hendrix.killing_floor_monterey",
+      "title": "Killing Floor (Monterey live)",
+      "era": "Monterey 1967",
+      "amp_reference": "amp.blackflag_1967",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [],
+      "evidence": "P; exact head revision uncertain",
+      "status": "implemented_tone_estimate",
+      "program_id": 142,
+      "enabled": true,
+      "program_index": 141
+    },
+    {
+      "plan_id": "hendrix.wild_thing_monterey",
+      "title": "Wild Thing (Monterey live)",
+      "era": "Monterey 1967",
+      "amp_reference": "amp.blackflag_1967",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [
+        "pedal.fuzz_ge"
+      ],
+      "evidence": "P",
+      "status": "implemented_tone_estimate",
+      "program_id": 143,
+      "enabled": true,
+      "program_index": 142
+    },
+    {
+      "plan_id": "hendrix.little_wing",
+      "title": "Little Wing - clean",
+      "era": "Axis: Bold as Love",
+      "amp_reference": "amp.jtm45_100_1966",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [
+        "fx.studio_ambience"
+      ],
+      "evidence": "E; no 1969 Uni-Vibe",
+      "status": "implemented_tone_estimate",
+      "program_id": 144,
+      "enabled": true,
+      "program_index": 143
+    },
+    {
+      "plan_id": "hendrix.spanish_castle_magic",
+      "title": "Spanish Castle Magic",
+      "era": "Axis: Bold as Love",
+      "amp_reference": "amp.blackflag_1967",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [
+        "pedal.fuzz_ge"
+      ],
+      "evidence": "P",
+      "status": "implemented_tone_estimate",
+      "program_id": 145,
+      "enabled": true,
+      "program_index": 144
+    },
+    {
+      "plan_id": "hendrix.castles_made_of_sand",
+      "title": "Castles Made of Sand - clean",
+      "era": "Axis: Bold as Love",
+      "amp_reference": "amp.jtm45_100_1966",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [
+        "fx.studio_ambience"
+      ],
+      "evidence": "E",
+      "status": "implemented_tone_estimate",
+      "program_id": 146,
+      "enabled": true,
+      "program_index": 145
+    },
+    {
+      "plan_id": "hendrix.bold_as_love",
+      "title": "Bold as Love - lead",
+      "era": "Axis: Bold as Love",
+      "amp_reference": "amp.blackflag_1967",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [
+        "pedal.fuzz_ge",
+        "fx.studio_ambience"
+      ],
+      "evidence": "E",
+      "status": "implemented_tone_estimate",
+      "program_id": 147,
+      "enabled": true,
+      "program_index": 146
+    },
+    {
+      "plan_id": "hendrix.if_6_was_9",
+      "title": "If 6 Was 9",
+      "era": "Axis: Bold as Love",
+      "amp_reference": "amp.blackflag_1967",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [
+        "pedal.fuzz_ge"
+      ],
+      "evidence": "P/E",
+      "status": "implemented_tone_estimate",
+      "program_id": 148,
+      "enabled": true,
+      "program_index": 147
+    },
+    {
+      "plan_id": "hendrix.voodoo_chile",
+      "title": "Voodoo Chile (long jam)",
+      "era": "Electric Ladyland",
+      "amp_reference": "amp.showman_ab763",
+      "cab_reference": "cab.jbl_d130f_2x15",
+      "pedal_effect_references": [
+        "fx.studio_ambience"
+      ],
+      "evidence": "D: Showman recollection; cabinet proposed",
+      "status": "implemented_tone_estimate",
+      "program_id": 149,
+      "enabled": true,
+      "program_index": 148
+    },
+    {
+      "plan_id": "hendrix.voodoo_child_slight_return",
+      "title": "Voodoo Child (Slight Return)",
+      "era": "Electric Ladyland",
+      "amp_reference": "amp.superlead_1969",
+      "cab_reference": "cab.h55_straight",
+      "pedal_effect_references": [
+        "pedal.vox_v846",
+        "pedal.fuzz_ge"
+      ],
+      "evidence": "P/E",
+      "status": "implemented_tone_estimate",
+      "program_id": 150,
+      "enabled": true,
+      "program_index": 149
+    },
+    {
+      "plan_id": "hendrix.all_along_watchtower",
+      "title": "All Along the Watchtower - electric lead",
+      "era": "Electric Ladyland",
+      "amp_reference": "amp.blackflag_1967",
+      "cab_reference": "cab.m75_early",
+      "pedal_effect_references": [
+        "pedal.fuzz_ge",
+        "fx.studio_ambience"
+      ],
+      "evidence": "E",
+      "status": "implemented_tone_estimate",
+      "program_id": 151,
+      "enabled": true,
+      "program_index": 150
+    },
+    {
+      "plan_id": "hendrix.come_on",
+      "title": "Come On (Part One)",
+      "era": "Electric Ladyland",
+      "amp_reference": "amp.superlead_1969",
+      "cab_reference": "cab.h55_straight",
+      "pedal_effect_references": [
+        "pedal.fuzz_ge"
+      ],
+      "evidence": "P",
+      "status": "implemented_tone_estimate",
+      "program_id": 152,
+      "enabled": true,
+      "program_index": 151
+    },
+    {
+      "plan_id": "hendrix.rainy_day",
+      "title": "Rainy Day, Dream Away",
+      "era": "Electric Ladyland",
+      "amp_reference": "amp.twin_reference",
+      "cab_reference": "cab.twin_2x12",
+      "pedal_effect_references": [
+        "pedal.vox_v846"
+      ],
+      "evidence": "E",
+      "status": "implemented_tone_estimate",
+      "program_id": 153,
+      "enabled": true,
+      "program_index": 152
+    },
+    {
+      "plan_id": "hendrix.star_spangled_banner",
+      "title": "The Star-Spangled Banner (Woodstock live)",
+      "era": "Woodstock 1969",
+      "amp_reference": "amp.superlead_1969",
+      "cab_reference": "cab.h55_straight",
+      "pedal_effect_references": [
+        "pedal.vox_v846",
+        "pedal.fuzz_si",
+        "pedal.univibe_1969"
+      ],
+      "evidence": "D: venue amp; effect states and cab uncertain",
+      "status": "implemented_tone_estimate",
+      "program_id": 154,
+      "enabled": true,
+      "program_index": 153
+    },
+    {
+      "plan_id": "hendrix.machine_gun",
+      "title": "Machine Gun",
+      "era": "Band of Gypsys",
+      "amp_reference": "amp.superlead_1969",
+      "cab_reference": "cab.h55_straight",
+      "pedal_effect_references": [
+        "pedal.vox_v846",
+        "pedal.fuzz_si",
+        "pedal.univibe_1969"
+      ],
+      "evidence": "D: live era and vibe association; exact settings proposed",
+      "status": "implemented_tone_estimate",
+      "program_id": 155,
+      "enabled": true,
+      "program_index": 154
+    },
+    {
+      "plan_id": "hendrix.who_knows",
+      "title": "Who Knows",
+      "era": "Band of Gypsys",
+      "amp_reference": "amp.superlead_1969",
+      "cab_reference": "cab.h55_straight",
+      "pedal_effect_references": [
+        "pedal.fuzz_si"
+      ],
+      "evidence": "P",
+      "status": "implemented_tone_estimate",
+      "program_id": 156,
+      "enabled": true,
+      "program_index": 155
+    },
+    {
+      "plan_id": "hendrix.message_to_love",
+      "title": "Message to Love",
+      "era": "Band of Gypsys",
+      "amp_reference": "amp.superlead_1969",
+      "cab_reference": "cab.h55_straight",
+      "pedal_effect_references": [
+        "pedal.vox_v846",
+        "pedal.fuzz_si",
+        "pedal.univibe_1969"
+      ],
+      "evidence": "P",
+      "status": "implemented_tone_estimate",
+      "program_id": 157,
+      "enabled": true,
+      "program_index": 156
+    }
+  ],
+  "program_id_meaning": "Permanent stable ID (not JUCE zero-based host program index)."
+}

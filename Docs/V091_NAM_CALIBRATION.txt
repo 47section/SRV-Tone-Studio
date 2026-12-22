@@ -1,0 +1,41 @@
+v0.9.1 — user-supplied Super Reverb NAM reference (full 8 hidden channels, 48 kHz). Independent synthetic DI, 30 windows. Capture metadata: amp_cab; filename: CAB FREE. The physical configuration is unconfirmed. No user audio or capture weights shipped.
+
+--- Native 4x10 hypothesis ---
+Matched DI/reference | 48000 Hz | 122400 samples | 30 windows | 39 training trials
+Native amp 0 cabinet 0 | engine latency compensated 16 samples
+Train/validation/final test: 10/10/10 windows. Weighted FFT band, RMS, crest & envelope error (dB; lower is better)
+Baseline train 7.148 validation 10.010 test 7.031 gain trim -6.357 dB
+Selected train 5.822 validation 8.952 test 6.454 gain trim -10.680 dB
+Amp drive: 5.500 (baseline 4.000)
+Master: 8.250 (baseline 6.000)
+Bass: 7.250 (baseline 5.000)
+Middle: 7.250 (baseline 5.000)
+Treble: 5.750 (baseline 5.000)
+Presence: 2.750 (baseline 5.000)
+Input: 0.000 (baseline 0.000)
+Mic off-axis: 62.000 (baseline 35.000)
+Refined circuit: On
+Bright: On
+Normal channel: Off
+Reference gain trim -10.680 dB; apply with output/fader, check headroom.
+Final test improved; synthetic/paired reference match is not waveform-level, listening, or historical song verification.
+
+--- Native cabinet bypass hypothesis ---
+Matched DI/reference | 48000 Hz | 122400 samples | 30 windows | 35 training trials
+Native amp 0 cabinet 6 | engine latency compensated 16 samples
+Train/validation/final test: 10/10/10 windows. Weighted FFT band, RMS, crest & envelope error (dB; lower is better)
+Baseline train 7.408 validation 10.181 test 7.402 gain trim -6.020 dB
+Selected train 6.662 validation 9.427 test 7.010 gain trim -9.590 dB
+Amp drive: 5.500 (baseline 4.000)
+Master: 7.500 (baseline 6.000)
+Bass: 6.500 (baseline 5.000)
+Middle: 6.500 (baseline 5.000)
+Treble: 5.000 (baseline 5.000)
+Presence: 3.500 (baseline 5.000)
+Input: 0.000 (baseline 0.000)
+Mic off-axis: 35.000 (baseline 35.000)
+Refined circuit: On
+Bright: On
+Normal channel: Off
+Reference gain trim -9.590 dB; apply with output/fader, check headroom.
+Final test improved; synthetic/paired reference match is not waveform-level, listening, or historical song verification.

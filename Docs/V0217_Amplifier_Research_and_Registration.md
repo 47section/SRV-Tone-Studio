@@ -1,0 +1,77 @@
+# Vintage Blues Tone Studio v0.21.7 — amplifier faceplate and enclosure research
+
+## Scope and design conclusion
+
+v0.21.6 scaled 22 of 24 amp views from the same 1200 × 357 shell aspect ratio. The separate height rule produced floating plates of arbitrary size, even though the control boxes were tested for non-overlap. Nine active shell images were opaque RGB. This revision replaces those shared assumptions with 15 new isolated photographic-style head cutouts and two retained transparent user-reference shells (Filmosound and Silvertone). Every model uses a registered, conservative rectangle measured **inside** the blank metal face shown in its active image. No extra opaque faceplate or backdrop is painted over valid artwork, and a cropped lamp glow cannot intrude on adjacent controls.
+
+The references distinguish real historical products from the existing simulator's abstracted circuit controls. Combo amplifiers remain head conversions because this application models cabinets in a separate stage. The photographic-style renditions are original generated illustrations, not manufacturer photos or exact engineering drawings. Logical pixel dimensions are design targets at the normal editor viewport, not physical inches or millimeters; some families share artwork where revisions principally differ electrically. A full historical two-channel panel would require separate knobs for both channels and potentially additional circuit parameters. This visual release intentionally does not add those controls, change DSP, introduce fake functional knobs or alter automation.
+
+## Model-by-model review
+
+Reference IDs link to the evidence below. W × H is the resulting logical head rectangle at a 1332 × 592 available amplifier view. Pixel rounding and the fit algorithm can change these slightly on other supported viewport sizes.
+
+| Model | Real layout / comparison | v0.21.7 correction | Head W × H |
+|---|---|---|---:|
+| Blackface Super | 1964/65 AB763 Super Reverb combo; normal and vibrato inputs/bright switches first, V/T/B and V/T/M/B/R/S/I. [1,2] | Head-only black and silver grille; channel/input/bright block left, shared four pots, pilot right. Reverb/trem controls remain elsewhere. | 650 × 214 |
+| Blackface 15 | 1964 Vibroverb combo, both channels lack a native middle control. [1,2] | Shared blackface head family; V/T/B only on face. Existing mid parameter kept as clearly labeled Mid trim above head. | 625 × 205 |
+| Tweed 4x10 | Narrow-panel Bassman 5F6-A has rear-facing/top controls, chickenhead knobs, two channel volumes and presence. [3] | Tweed head conversion with chrome upper strip, existing single volume, EQ and presence. No invented second channel. | 580 × 231 |
+| Boutique Overdrive | Overdrive Special variants have input, voicing toggles, volume/EQ, OD level/ratio, master/presence; exact layouts vary. [4] | Compact silver lower face, black grille, master before presence; retains existing simplified gain/EQ/master topology. | 650 × 263 |
+| British Major | 200 W model is taller than standard Marshall 100 W cabinets; vintage catalog shows dedicated 200 W panel. [5,6] | Separate tall brass-panel head; 200W-family proportions, grouped existing five controls. Legacy model does not expose an independent second input volume. | 745 × 372 |
+| Steel String Clean | Generic SSS-inspired clean, not one identified original chassis. [7,8] | Taller silver-panel singer-family enclosure; six existing knobs, master before presence. | 620 × 293 |
+| Blackface Twin | Twin Reverb combo has two channel banks and upper black face, four EQ knobs per channel including volume; actual combo 26.5 × 19.87 in. [9] | Head only (speaker in Cabinet tab), channel/input/bright left and shared knobs. | 690 × 255 |
+| British Club Clean | CUB10 physical combo (Laney lists three controls: gain, tone, volume). The user's CUB-style art and existing generic sim do not match that exact circuit/control count. [10] | Separate compact gold-panel club enclosure; retains five existing simulator controls rather than falsely claiming circuit fidelity. | 626 × 225 |
+| NAM Capture | No fixed analog prototype: parameters belong to post-capture EQ. | Dedicated compact silver-panel generic head; Volume/Bass/Middle/Treble remain, dB indication in caption, no manufacturer identity. | 565 × 192 |
+| Steel String Singer #002 | #002 layout/schematic research includes stepped high/low filters and independent bright, deep and other voicings. A documented clone uses approximately 25.5 × 12 in outer shell. [7,8] | Tall silver-panel head, 6 selector controls grouped left, six rotary controls clustered, Level before Presence. Filters remain existing live selectors; shared modernized layout is not a reproduction of the original fascia. | 710 × 336 |
+| Bluesbreaker 1962 | 1962 combo controls historically on top/rear: two volumes, T/M/B/P, speed/intensity; exact orientation varies by viewing side. [11] | Brass-and-grille head conversion; dual volumes together, EQ, tremolo pair. Bright-cap setting is simulated extra; input routing above. | 715 × 303 |
+| JTM45/100 KT66 | JTM45/100 early big heads, dual inputs/volumes followed by shared EQ/presence. The contemporary JTM45 reissue 665 × 265 mm is a related reference, not an original 100 W measurement. [5,12] | Plexi head; order Hi Treble, Normal, Treble, Middle, Bass, Presence. Channel/bright/input controls left. | 730 × 311 |
+| Champ 5F1 | Vintage Champ 5F1 small 1×8 combo with two inputs and one volume on top. [2,13] | Dedicated petite tweed head conversion, one rotary and input selector. | 430 × 222 |
+| HD-130 Reverb | HD-130 reissue manual shows two channels, V/T/M/B, bright, reverb/trem and power controls, head 686.4 × 304.4 mm; vintage specs differ. [14] | Dedicated silver-grille American head; existing single V/T/M/B/master and input/power selectors. Time-based effects stay in Effects tab. | 690 × 284 |
+| AC30 Top Boost | 1963–68 copper-panel Top Boost integrated treble/bass, separate channel volumes, Tone Cut toward end. Original controls top/rear of combo or Super Twin. [15] | Compact head-only AC30 appearance, diamond grille, copper strip, input/channel selector; Normal, Top Boost, Treble, Bass, Cut. | 700 × 269 |
+| Dual Showman Reverb | Silverface 1968 onward piggyback head, taller cabinet for reverb; 13 × 26 × 9 in. Period panel is two channels with full reverb/vibrato controls. [16] | Dedicated larger silver-grille head rather than Twin art; retained blackface-style visual interpretation from supplied/user artwork. Real head is taller relative to width than this illustration. | 772 × 280 |
+| Super Lead 100 EL34 | Marshall 1959 100 W reissue reference 740 × 305 mm; two volumes, T/M/B/P, four inputs. [17] | Plexi gold strip, correct two-volume-before-EQ order, input/channel/bright left. | 740 × 315 |
+| Blackface / Silverface Champ | AA764 combo: two inputs, volume, treble, bass, switch and pilot. [18] | Dedicated petite blackface representative head; three knobs; Input selector and lamp. Blackface/silverface still share a circuit and visual representation. | 480 × 248 |
+| JTM45/100 early KT66 | Early 100 W Marshall variation; layout family relates to JTM, original unit dimensions vary. [5,12] | Slightly smaller Plexi-family head; twin volumes adjacent before EQ. | 720 × 306 |
+| JTM100 Black Flag EL34 1967 | Transitional reversed-JTM-logo JTM100, shared basic channel/EQ architecture. [5,19] | Existing circuit/revision name retained; same Plexi shell, grouped controls; no proprietary logo. | 730 × 311 |
+| Super Lead 100 EL34 1969–70 | Later Plexi/JMP Super Lead 1959, same six principal controls. [5,17] | Same head family and correctly grouped volumes; existing late revision DSP untouched. | 740 × 315 |
+| Blackface Showman (non-reverb) | 1963–67 head about 8 × 24 × 9.5 in; two channels, bright, trem. [20] | Black/silver head smaller than Reverb, V/T/M/B and bright/input choices, front lamp. | 640 × 237 |
+| Filmosound 385 (6V6) | Film projector amp guitar conversion commonly uses tone and volume; conversions differ. [21] | Retained transparent exposed-tube art, reduced overall size to reflect compact chassis; lamp left, Tone then Volume, reference cap diameter unchanged. | 560 × 298 |
+| Silvertone 1484 Twin Twelve | 1963–67 two-channel Danelectro-built piggyback, V/T/B for each, reverb, tremolo speed/strength; original head example 24 × 8.5 × 6 in. [22,23] | Retained transparent gray enclosure with integral brushed metal band, all nine pots grouped, switch bank first, lamp to right. No rectangular overlay. | 720 × 242 |
+
+## Layout changes and interaction
+
+- Prior standard spacing was 76–106 logical px center-to-center. New common spacing is 52 px on taller panels and 64 px on shallow ones (about 32–51% and 16–40% more compact, respectively). The rotary drawable area remains 29 px, preserving the previous Filmosound cap scale; the Skin computes the actual dial diameter from that area. On thin strips the editable numeric box sits beside the knob; on taller strips it sits beneath it. Small font and compact readouts are deliberate; numeric edit capability remains.
+- Model-specific aspect ratios are taken from the new, unwarped source cutouts rather than one fixed ratio. Small models and projector conversion are appropriately compact relative to large heads, and the Major/SSS are taller. They are visually informed, not measured to scale.
+- Switch banks stay at the input side; 2-position controls remain latching switches and multi-position choices remain selectable menus. The exact DSP control set is not expanded. Corrected visual ordering in British dual-volume heads, AC30, and the boutique master/presence pair. Filmosound retains tone/volume ordering.
+- Every active source image has four transparent corners, a transparent exterior and an opaque registered face region. All **15 new assets plus two retained** transparent images are embedded. Historical source and summary faceplate crops remain in the source tree unchanged. The Overview's intentionally cropped control-panel thumbnails are not full head images.
+- Face boundaries are defined once in image coordinates. Inward pixel rounding prevents the live bounds from breaching the blank panel when the viewport scales; power glow is clipped. Draw only on the original blank photograph plate, never a separate opaque border/overlay. UI components are packed with disjoint bounds.
+
+## Sources
+
+1. [Fender '65 Super Reverb reissue manual, panel diagram](https://cf3.zzounds.com/media/65_Super_Reverb-6bb0737b6002fc5b5c0fb7679c8038ac.pdf#page=6); [1964/65 Fender catalog](https://www.vintageguitarandbass.com/fender/catalogues/1964_1965_4.php).
+2. [Bonhams Gary Moore collection, vintage Super, 5F1 Champ and Vibroverb](https://images1.bonhams.com/original?src=Images%2Flive%2F2016-06%2F08%2FS-23239-0-1.pdf#page=60); [Black panel era reference](https://reverb.com/news/a-guide-to-blackface-era-fender-amps).
+3. [Fender Bassman history](https://www.fender.com/articles/parts-and-accessories/going-low-the-history-of-the-bassman); [Fender Bassman jumpering](https://www.fender.com/articles/parts-and-accessories/normal-and-bright-unite-jumpering-your-59-bassman); [Mojotone narrow panel Bassman field guide](https://mojotone.com/blogs/fender-field-guide/fender-narrow-panel-tweed-bassman).
+4. [MusicRadar Overdrive Special control walkthrough](https://www.musicradar.com/news/rumble-with-the-dumble-up-close-with-an-overdrive-special).
+5. [1971 Marshall catalog](https://www.preservationsound.com/wp-content/uploads/2010/11/Marshall_1971_cat.pdf).
+6. [Vintage Rocker's Marshall Major amplifier history](https://www.vintagerocker.com/marshall/major.php).
+7. [SSS #002 layout research, The Amp Garage](https://ampgarage.com/forum/viewtopic.php?f=5&t=32047).
+8. [Ryan Colgan #002 reconstruction and head dimensions](https://github.com/colganr/steel-string-singer-sn-002); [related modern SSS-style head specifications](https://amplifiednation.com/product/sss/).
+9. [Fender '65 Twin Reverb](https://www.fender.com/products/65-twin-reverb); [Mojotone control layout](https://mojotone.com/blogs/fender-field-guide/fender-65-twin-reverb).
+10. [Laney CUB10 discontinued model](https://www.laney.co.uk/discontinued/cub10); [Laney CUB10 original manual](https://www.laneymusic.ro/manualul-utilizatorului/Laney_Cub10_Manual.pdf).
+11. [Marshall 1962 control reference](https://www.manualslib.com/guide/3978001/marshall-1962-manual.html); [Marshall vintage manual](https://images.thomann.de/pics/atg/atgdata/document/manual/vintage_bda_deutsch.pdf#page=5).
+12. [Marshall JTM45 2245 contemporary reissue](https://www.marshall.com/us/en/product/jtm45-2245-vintage-reissue-head).
+13. [Fender '57 Custom Champ](https://www.fender.com/products/57-custom-champ).
+14. [Music Man 212/HD130 reissue manual](https://www.music-man.com/assets/images/amps/212hd130.pdf#page=7).
+15. [Archival AC30 copper panel Top Boost photos and circuit history](https://www.voxac30.org.uk/vox_ac30_top_boost_integrated.html); [original 1964 serial 10348](https://www.voxac30.org.uk/vox_ac30_copper_panel_boost_10348.html).
+16. [Mojotone Dual Showman Reverb field guide](https://mojotone.com/blogs/fender-field-guide/fender-silverface-dual-showman-reverb).
+17. [Marshall 1959 Handwired 100W head](https://www.marshall.com/us/en/product/1959-handwired-head).
+18. [AA764 Blackface Champ](https://mojotone.com/blogs/fender-field-guide/fender-blackface-champ); [Silverface Champ](https://mojotone.com/blogs/fender-field-guide/fender-silverface-champ).
+19. [1966/67 JTM100 Black Flag reference photographs/history](https://www.groundguitar.com/paul-kossoff-guitars-and-gear/paul-kossoffs-1966-67-marshall-jtm100/).
+20. [Mojotone Blackface Showman field guide](https://mojotone.com/blogs/fender-field-guide/fender-blackface-showman).
+21. [Uncle Doug, documenting Filmosound 385 guitar conversion](https://www.youtube.com/watch?v=4vwrZSgg9ck); [Filmosound conversion controls](https://www.stompboxsupply.com/products/filmosound-385-399-projector-amp).
+22. [Silvertone World 1484 vintage Sears catalog and model details](https://www.silvertoneworld.net/amplifiers/1484/1484.html).
+23. [Documented vintage 1965 Silvertone 1484 head dimensions and photos](https://www.creamcitymusic.com/vintage-1965-silvertone-model-1484-twin-twelve-30w-2x12-piggyback-amp-serviced/).
+
+## Validation and limitations
+
+The shared v0.21.7 editor and art are used by both build targets; DSP directory, processor, factory preset IDs, automation parameters and audio processing are unchanged. All 157 deterministic 4096-sample stereo renders at 48 kHz match v0.21.6 byte-for-byte. The 25,584 geometry combinations (24 models × 41 widths × 26 heights) include 126,854 knob bounds and 45,838 switch bounds and pass. Alpha audit independently verifies all 17 active assets' dimensions, RGBA encoding, transparent corners and opaque panel pixels. The illustrated 24-model proof uses actual image assets, actual calculated rectangles and example markings; it is not a live JUCE screenshot. It cannot verify Windows font rendering, live click behavior or DPI scaling. Compiling, opening both Windows targets and checking faceplates at normal/min/max editor size is the remaining acceptance test. The high-contrast blank art is original photographic-style generated material and is not an assertion that dimensions, switch type or physical circuit match exact historical units.
+

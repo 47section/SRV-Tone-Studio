@@ -1,0 +1,40 @@
+v0.21.3 validation results
+PASS audit_pedal_migration_v019
+PASS test_amp_panel
+PASS test_cab_photo
+PASS test_circuits
+PASS test_engine
+PASS test_native
+PASS test_rig
+PASS test_signal_flow
+PASS test_studio_room
+PASS test_ui_layout
+PASS test_v010
+PASS test_v0131
+PASS test_v014
+PASS test_v015
+PASS test_v016
+PASS test_v017
+PASS test_v0171
+PASS test_v018
+PASS test_v0181
+PASS test_v019
+PASS test_v020
+PASS test_v0202
+PASS test_v0203
+PASS test_v0204
+PASS test_v021
+PASS test_v0211
+PASS test_v0212
+PASS test_v05
+PASS test_v06
+PASS test_v061
+PASS test_v07
+PASS test_v08
+PASS test_v09
+PASS test_v091
+PASS test_v0213
+Original 132 program render: BIT IDENTICAL
+SHA256 e5c0893309aab34c176c21a949b1d9b8f8b25f168b93ae5544d09097f1ad473e
+Seven static source audits: PASS
+Windows binaries: not built here

@@ -1,0 +1,29 @@
+factory_slot,signal_chain_index,result,preset
+32,0,RETAIN,Texas Flood - Dual Combo
+32,1,RETAIN,Texas Flood - Dual Combo
+33,0,RETAIN,Pride and Joy - Clean + Drive
+33,1,RETAIN,Pride and Joy - Clean + Drive
+36,0,RETAIN,Lenny - Twin / Steel String
+36,1,RETAIN,Lenny - Twin / Steel String
+37,0,RETAIN,1984 - Four Combo Stack
+37,1,RETAIN,1984 - Four Combo Stack
+37,2,RETAIN,1984 - Four Combo Stack
+37,3,RETAIN,1984 - Four Combo Stack
+38,0,RETAIN,1988 - Major / Steel String
+38,1,RETAIN,1988 - Major / Steel String
+39,0,RETAIN,1990 - Double Tweed
+39,1,RETAIN,1990 - Double Tweed
+40,-1,RETAIN,Voodoo Child - Wah / Dual Stack
+40,0,RETAIN,Voodoo Child - Wah / Dual Stack
+40,1,RETAIN,Voodoo Child - Wah / Dual Stack
+41,0,RETAIN,Riviera - Spacious Clean
+41,1,RETAIN,Riviera - Spacious Clean
+75,0,PASS,Super Reverb - Reference (4x10)
+76,0,PASS,Super Reverb - Reference (cab bypass)
+118,0,RETAIN,Cold Shot - Vibratone Crossover
+118,1,RETAIN,Cold Shot - Vibratone Crossover
+119,0,RETAIN,Cold Shot - Dedicated Rotary Driver
+119,1,RETAIN,Cold Shot - Dedicated Rotary Driver
+120,0,RETAIN,Late 80s - Major / Steel / Rotary
+120,1,RETAIN,Late 80s - Major / Steel / Rotary
+120,2,RETAIN,Late 80s - Major / Steel / Rotary
