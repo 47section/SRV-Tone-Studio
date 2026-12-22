@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.22)
-project(SRVToneStudio VERSION 0.21.8 LANGUAGES C CXX)
+project(SRVToneStudio VERSION 0.21.9 LANGUAGES C CXX)
 if(MSVC)
   add_compile_options(/utf-8)
 endif()
@@ -124,6 +124,9 @@ if(SRV_BUILD_TESTS)
   add_executable(srv_v0218_tests Tests/test_v0218.cpp)
   target_compile_features(srv_v0218_tests PRIVATE cxx_std_17)
   add_test(NAME v0218 COMMAND srv_v0218_tests)
+  add_executable(srv_v0219_tests Tests/test_v0219.cpp)
+  target_compile_features(srv_v0219_tests PRIVATE cxx_std_17)
+  add_test(NAME v0219 COMMAND srv_v0219_tests)
   add_executable(srv_native_tests Tests/test_native.cpp)
   target_compile_features(srv_native_tests PRIVATE cxx_std_17)
   add_test(NAME native_audio_route COMMAND srv_native_tests)
@@ -138,7 +141,7 @@ if(SRV_BUILD_TESTS)
   # These standalone tests use assert; keep checks alive in the Windows
   # Release build as well as in Debug. Do not change plugin compile flags.
   foreach(t srv_engine_tests srv_rig_tests srv_circuit_tests srv_v05_tests srv_v06_tests
-            srv_v061_tests srv_v07_tests srv_v08_tests srv_v09_tests srv_v091_tests srv_v010_tests srv_ui_layout_tests srv_amp_panel_tests srv_cab_photo_tests srv_studio_room_tests srv_v0131_tests srv_v014_tests srv_v015_tests srv_v016_tests srv_v017_tests srv_v0171_tests srv_v018_tests srv_v0181_tests srv_v019_tests srv_pedal_migration_v019 srv_v020_tests srv_v0202_tests srv_v0203_tests srv_v0204_tests srv_v021_tests srv_v0211_tests srv_v0212_tests srv_v0213_tests srv_v0214_tests srv_v0215_tests srv_v0218_tests srv_signal_flow_tests srv_native_tests)
+            srv_v061_tests srv_v07_tests srv_v08_tests srv_v09_tests srv_v091_tests srv_v010_tests srv_ui_layout_tests srv_amp_panel_tests srv_cab_photo_tests srv_studio_room_tests srv_v0131_tests srv_v014_tests srv_v015_tests srv_v016_tests srv_v017_tests srv_v0171_tests srv_v018_tests srv_v0181_tests srv_v019_tests srv_pedal_migration_v019 srv_v020_tests srv_v0202_tests srv_v0203_tests srv_v0204_tests srv_v021_tests srv_v0211_tests srv_v0212_tests srv_v0213_tests srv_v0214_tests srv_v0215_tests srv_v0218_tests srv_v0219_tests srv_signal_flow_tests srv_native_tests)
     if(MSVC)
       target_compile_options(${t} PRIVATE /UNDEBUG)
     else()
@@ -225,7 +228,7 @@ if(SRV_BUILD_PLUGIN OR SRV_BUILD_STANDALONE)
       Assets/Panels/silver_champ.png Assets/Panels/filmosound385_panel.png Assets/Panels/silvertone1484_panel.png)
   juce_add_binary_data(SRVStudioRoomImageData
     HEADER_NAME StudioRoomImages.h NAMESPACE SRVStudioRoomImages
-    SOURCES Assets/Backgrounds/amp_background_1.jpg Assets/Backgrounds/amp_background_2.jpg Assets/Backgrounds/amp_background_3.jpg Assets/Backgrounds/amp_background_4.jpg Assets/Backgrounds/amp_background_5.jpg Assets/Backgrounds/amp_background_6.jpg Assets/Backgrounds/studio_mirrored.jpg Assets/Backgrounds/studio_original.jpg Assets/Studio/studio_background.png Assets/Studio/stand_base.png
+    SOURCES Assets/Backgrounds/amp_background_1.jpg Assets/Backgrounds/amp_background_3.jpg Assets/Backgrounds/studio_mirrored.jpg Assets/Backgrounds/studio_original.jpg Assets/Studio/studio_background.png Assets/Studio/stand_base.png
       Assets/Studio/cab_american_4x10.png Assets/Studio/cab_american_1x15.png
       Assets/Studio/cab_american_2x12.png Assets/Studio/cab_rotary_1x10.png
       Assets/Studio/cab_boutique_4x12.png Assets/Studio/cab_british_4x12.png

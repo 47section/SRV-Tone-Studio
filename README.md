@@ -1,9 +1,9 @@
-# Vintage Blues Tone Studio — v0.21.8 Standalone and VST3 Edition
+# Vintage Blues Tone Studio — v0.21.9 Standalone and VST3 Edition
 ## Windows x64 native application and VST3 source
 
 ## Standalone Edition
 
-This is a separate Windows x64 desktop program using the shared v0.21.8 editor, processor and all 157 factory presets directly. A DAW, installed VST3 binary and plugin-scanning host are not required. The VST3 uses the same v0.21.8 shared DSP, editor, assets and settings.
+This is a separate Windows x64 desktop program using the shared v0.21.9 editor, processor and all 157 factory presets directly. A DAW, installed VST3 binary and plugin-scanning host are not required. The VST3 uses the same v0.21.9 shared DSP, editor, assets and settings.
 
 ### Build and run (Windows)
 
@@ -22,9 +22,17 @@ Neither Windows binary has been compiled in the portable Linux validation enviro
 1. Extract into a fresh directory; close REAPER or other DAW.
 2. Run **build-windows-x64.bat** to compile the x64 VST3 and run the DSP tests.
 3. Back up the previous plugin and copy the entire **dist/Vintage Blues Tone Studio.vst3** bundle into your usual VST3 folder (typically C:/Program Files/Common Files/VST3). Do not leave two installed copies with the same plugin identity.
-4. Rescan your DAW, open a copy of a saved session and confirm the header shows v0.21.8. Check all four signal chains, automation recall, new amplifiers/cabinets, Blackface toggles and rotary graphics.
+4. Rescan your DAW, open a copy of a saved session and confirm the header shows v0.21.9. Check all four signal chains, automation recall, new amplifiers/cabinets, Blackface toggles and rotary graphics.
 
-## New in v0.21.8 — both editions
+## New in v0.21.9 — both editions
+
+- Pedal-family-specific photo geometry preserving enclosure aspect ratios and relative sizes; round fuzz housings are wider than compact overdrives. Corrected Fuzz Face, Tone Bender, Octavia, Rangemaster, wah, Uni-Vibe, and compact drive controls. Six pedals per visual page for readable controls; the underlying chain capacity and duplicate-pedal identities are unchanged.
+- Smaller photographic potentiometers, transparent editable numeric fields, compact on-face switch caps, and readable contrast. Separate software wah controls remain beside the physical treadle. Global Pedals, Effects and Aux rack modules share centered controls and bounded title/power/action regions.
+- Amp artwork, panel, controls and power indicator move together to the floor datum, with a contact shadow on photo backgrounds. The amp model artwork and panel registration remain intact.
+- Amplifier backgrounds: Original, Dark wood slats, Natural wood studio, Symmetric studio. Cabinet/Mic backgrounds: Original, Natural wood studio, Studio with rug, Symmetric studio. Unsupported saved appearance IDs return to Original. Unused background assets are excluded from the new package.
+- Audio DSP, preset definitions, automation identifiers and processor bindings unchanged from v0.21.8. See [v0.21.9 release notes and acceptance checklist](Docs/v0.21.9_Release_Notes.md).
+
+## New in v0.21.8 — both editions (historical)
 
 - Historical-style rack faces for Global Pedals, Effects and Aux returns, and distinct lane pedal enclosures for the vintage wah/fuzz/boost, three Tube Screamer variants, Bluesbreaker, Timmy and Gladio families. Gate, compressor and ordinary clean boost retain their existing generic enclosures. All live controls are separate from the photo.
 - Uni-Vibe now appears as a centered, reorderable two-piece effect with its own speed treadle, volume, intensity, chorus/vibrato toggle and standby switch. One per lane. Existing active patches are promoted to installed status at their original last-pedal position; unity volume is the default. Standby retains the unit.
@@ -81,7 +89,7 @@ Neither Windows binary has been compiled in the portable Linux validation enviro
 
 ## Historical release notes (previous packages)
 
-The following release-specific instructions apply to their named historical releases, not v0.21.8.
+The following release-specific instructions apply to their named historical releases, not v0.21.9.
 
 ## New in v0.21.2 — both editions
 - Blackface Super, Blackface 15 and Blackface Twin hardware toggles remain clickable in the modern rig even when the saved amp uses its original voicing. An explicit switch click activates the AB763 circuit on that chain; simply loading or selecting an amp does not migrate its sound. The historical single-engine rig remains internally compatible and does not gain unsupported switches.
