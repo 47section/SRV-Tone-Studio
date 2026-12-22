@@ -1,9 +1,9 @@
-# Vintage Blues Tone Studio — v0.21.9 Standalone and VST3 Edition
+# Vintage Blues Tone Studio — v0.21.10 Standalone and VST3 Edition
 ## Windows x64 native application and VST3 source
 
 ## Standalone Edition
 
-This is a separate Windows x64 desktop program using the shared v0.21.9 editor, processor and all 157 factory presets directly. A DAW, installed VST3 binary and plugin-scanning host are not required. The VST3 uses the same v0.21.9 shared DSP, editor, assets and settings.
+This is a separate Windows x64 desktop program using the shared v0.21.10 editor, processor and all 157 factory presets directly. A DAW, installed VST3 binary and plugin-scanning host are not required. The VST3 uses the same v0.21.10 shared DSP, editor, assets and settings.
 
 ### Build and run (Windows)
 
@@ -22,9 +22,17 @@ Neither Windows binary has been compiled in the portable Linux validation enviro
 1. Extract into a fresh directory; close REAPER or other DAW.
 2. Run **build-windows-x64.bat** to compile the x64 VST3 and run the DSP tests.
 3. Back up the previous plugin and copy the entire **dist/Vintage Blues Tone Studio.vst3** bundle into your usual VST3 folder (typically C:/Program Files/Common Files/VST3). Do not leave two installed copies with the same plugin identity.
-4. Rescan your DAW, open a copy of a saved session and confirm the header shows v0.21.9. Check all four signal chains, automation recall, new amplifiers/cabinets, Blackface toggles and rotary graphics.
+4. Rescan your DAW, open a copy of a saved session and confirm the header shows v0.21.10. Check all four signal chains, automation recall, new amplifiers/cabinets, Blackface toggles and rotary graphics.
 
-## New in v0.21.9 — both editions
+## New in v0.21.10 — both editions
+
+- Registered a single pedal status lamp to the exposed face of each device. Repositioned Uni-Vibe controls, mode, bypass and speed treadle independently of the silver connector panel.
+- Added left-to-right, numbered pedal path cables, with return connections between rows and continuation markers across pages; fixed-board compatibility views describe their original signal order.
+- Compact Aux returns and rack controls, clear mounting-screw margins, centered narrower MIDI wah assignment selectors.
+- Same top-right background selector placement in Amplifier and Cabinet/Mic; updated Signal Flow to distinguish DAW stems, main stereo, auxiliary sends and the isolated feedback return.
+- Shared DSP, 157 factory preset definitions, parameter IDs and session compatibility remain unchanged. See [v0.21.10 release notes](Docs/v0.21.10_Release_Notes.md).
+
+## New in v0.21.9 — both editions (historical)
 
 - Pedal-family-specific photo geometry preserving enclosure aspect ratios and relative sizes; round fuzz housings are wider than compact overdrives. Corrected Fuzz Face, Tone Bender, Octavia, Rangemaster, wah, Uni-Vibe, and compact drive controls. Six pedals per visual page for readable controls; the underlying chain capacity and duplicate-pedal identities are unchanged.
 - Smaller photographic potentiometers, transparent editable numeric fields, compact on-face switch caps, and readable contrast. Separate software wah controls remain beside the physical treadle. Global Pedals, Effects and Aux rack modules share centered controls and bounded title/power/action regions.
