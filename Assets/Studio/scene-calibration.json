@@ -1,0 +1,405 @@
+{
+  "schema": "srv-studio-room-v2",
+  "designSpace": {
+    "width": 1600,
+    "height": 900
+  },
+  "background": "studio_background.png",
+  "cabinet": {
+    "floorY": 580,
+    "centerReferenceX": 800,
+    "anchorX": 0.5,
+    "models": [
+      {
+        "id": 0,
+        "asset": "cab_american_4x10.png",
+        "height": 365.0,
+        "px": [
+          478,
+          517
+        ],
+        "faceLTRB": [
+          0.055,
+          0.13,
+          0.945,
+          0.94
+        ],
+        "sha256": "80436df438d08731f0fe3943685ebb9cec7dcff34481a0b93752841e4c05afa0"
+      },
+      {
+        "id": 1,
+        "asset": "cab_american_1x15.png",
+        "height": 340.0,
+        "px": [
+          485,
+          516
+        ],
+        "faceLTRB": [
+          0.055,
+          0.13,
+          0.945,
+          0.94
+        ],
+        "sha256": "958123f4df92d34d922b970debcdab8d178bc39bd9282ee912a847afc30a04bb"
+      },
+      {
+        "id": 2,
+        "asset": "cab_boutique_4x12.png",
+        "height": 365.0,
+        "px": [
+          512,
+          567
+        ],
+        "faceLTRB": [
+          0.055,
+          0.13,
+          0.945,
+          0.94
+        ],
+        "sha256": "0dbc99f17c5449d195189690cc8ef7005d4eaaa0f70beeadcb0e5675276bdf7a"
+      },
+      {
+        "id": 3,
+        "asset": "cab_american_2x12.png",
+        "height": 315.0,
+        "px": [
+          579,
+          452
+        ],
+        "faceLTRB": [
+          0.055,
+          0.15,
+          0.945,
+          0.92
+        ],
+        "sha256": "1e457655b8b0760c5963e61ca8cbc4ff0442607131a4f1ac740e71152a9af039"
+      },
+      {
+        "id": 4,
+        "asset": "cab_british_4x12.png",
+        "height": 365.0,
+        "px": [
+          514,
+          566
+        ],
+        "faceLTRB": [
+          0.055,
+          0.135,
+          0.945,
+          0.94
+        ],
+        "sha256": "ae14f89b3e9b57d82bc8a0b5b3c38c5c1126bf2dd139c4a40f406acaf804eae2"
+      },
+      {
+        "id": 5,
+        "asset": "cab_rotary_1x10.png",
+        "height": 390.0,
+        "px": [
+          482,
+          503
+        ],
+        "faceLTRB": [
+          0.06,
+          0.12,
+          0.94,
+          0.95
+        ],
+        "sha256": "1da3057ca78e2607cf3780d9ce97528fcfffee72a39c3ed65d26e3af6e446c21"
+      },
+      {
+        "id": 7,
+        "asset": "cab_greenback_4x12.png",
+        "height": 390.0,
+        "px": [
+          518,
+          542
+        ],
+        "faceLTRB": [
+          0.055,
+          0.085,
+          0.945,
+          0.95
+        ],
+        "sha256": "e779b757d9d7fedd1ba8c86428c15913b6518a116e329668b43b67d9f080f8a1"
+      },
+      {
+        "id": 8,
+        "asset": "cab_tweed_1x8.png",
+        "height": 260.0,
+        "px": [
+          464,
+          551
+        ],
+        "faceLTRB": [
+          0.075,
+          0.26,
+          0.925,
+          0.87
+        ],
+        "sha256": "fa55610ad06e3c189133c2b83a0df7bff2aa733fb5419996ccb5b75fafbed9cf"
+      },
+      {
+        "id": 9,
+        "asset": "cab_jbl_2x12.png",
+        "height": 320.0,
+        "px": [
+          543,
+          418
+        ],
+        "faceLTRB": [
+          0.045,
+          0.15,
+          0.955,
+          0.92
+        ],
+        "sha256": "e0d361e25705fc6c84a4cf1b5fbe8216fd4b4679a11c3a3cfa72608452687131"
+      },
+      {
+        "id": 10,
+        "asset": "cab_alnico_2x12.png",
+        "height": 325.0,
+        "px": [
+          559,
+          417
+        ],
+        "faceLTRB": [
+          0.05,
+          0.15,
+          0.95,
+          0.92
+        ],
+        "sha256": "1b3169a7f160c966ba823aaf9cb57a3496bf128f4333188df0519cdc337b1074"
+      },
+      {
+        "id": 11,
+        "asset": "cab_jbl_2x15.png",
+        "height": 390.0,
+        "px": [
+          353,
+          592
+        ],
+        "faceLTRB": [
+          0.055,
+          0.1,
+          0.945,
+          0.96
+        ],
+        "sha256": "6bd61df3cefb776ae0d7a75988558db77a83c2d029f9b05b808691e7cd757287"
+      },
+      {
+        "id": 12,
+        "asset": "cab_blackface_1x8.png",
+        "height": 270.0,
+        "px": [
+          413,
+          412
+        ],
+        "faceLTRB": [
+          0.075,
+          0.2,
+          0.925,
+          0.87
+        ],
+        "sha256": "9d4d2eb4b7218cb597ef68194ecf2ffffb95bbd2bdbdff682d68b474dc36af1d"
+      },
+      {
+        "id": 13,
+        "asset": "cab_greenback_4x12.png",
+        "height": 390.0,
+        "px": [
+          518,
+          542
+        ],
+        "faceLTRB": [
+          0.055,
+          0.085,
+          0.945,
+          0.95
+        ],
+        "sha256": "e779b757d9d7fedd1ba8c86428c15913b6518a116e329668b43b67d9f080f8a1"
+      },
+      {
+        "id": 14,
+        "asset": "cab_g12h_slant_4x12.png",
+        "height": 390.0,
+        "px": [
+          609,
+          650
+        ],
+        "faceLTRB": [
+          0.103,
+          0.095,
+          0.805,
+          0.915
+        ],
+        "sha256": "96e7565068231e9b0ed8f2864bce5fba12144baab08e9c94fc38a428266f4af6"
+      },
+      {
+        "id": 15,
+        "asset": "cab_greenback_4x12.png",
+        "height": 390.0,
+        "px": [
+          518,
+          542
+        ],
+        "faceLTRB": [
+          0.055,
+          0.085,
+          0.945,
+          0.95
+        ],
+        "sha256": "e779b757d9d7fedd1ba8c86428c15913b6518a116e329668b43b67d9f080f8a1"
+      },
+      {
+        "id": 16,
+        "asset": "cab_jbl_2x15.png",
+        "height": 390.0,
+        "px": [
+          353,
+          592
+        ],
+        "faceLTRB": [
+          0.055,
+          0.1,
+          0.945,
+          0.96
+        ],
+        "sha256": "6bd61df3cefb776ae0d7a75988558db77a83c2d029f9b05b808691e7cd757287"
+      },
+      {
+        "id": 17,
+        "asset": "cab_american_2x12.png",
+        "height": 315.0,
+        "px": [
+          579,
+          452
+        ],
+        "faceLTRB": [
+          0.055,
+          0.15,
+          0.945,
+          0.92
+        ],
+        "sha256": "1e457655b8b0760c5963e61ca8cbc4ff0442607131a4f1ac740e71152a9af039"
+      },
+      {
+        "id": 18,
+        "asset": "cab_american_1x15.png",
+        "height": 285.0,
+        "px": [
+          485,
+          516
+        ],
+        "faceLTRB": [
+          0.055,
+          0.13,
+          0.945,
+          0.94
+        ],
+        "sha256": "958123f4df92d34d922b970debcdab8d178bc39bd9282ee912a847afc30a04bb"
+      },
+      {
+        "id": 19,
+        "asset": "cab_american_2x12.png",
+        "height": 315.0,
+        "px": [
+          579,
+          452
+        ],
+        "faceLTRB": [
+          0.055,
+          0.15,
+          0.945,
+          0.92
+        ],
+        "sha256": "1e457655b8b0760c5963e61ca8cbc4ff0442607131a4f1ac740e71152a9af039"
+      }
+    ],
+    "rugBackY": 529
+  },
+  "position": {
+    "x": {
+      "min": -100,
+      "max": 100,
+      "step": 1
+    },
+    "y": {
+      "min": -100,
+      "max": 100,
+      "step": 1
+    },
+    "zCm": {
+      "min": 2,
+      "max": 100,
+      "step": 0.5
+    }
+  },
+  "projection": {
+    "deltaZ": "zCm - 2",
+    "horizontalScalePerCm": 0.0011,
+    "centerX": 800,
+    "verticalOffsetPerCm": 1.2,
+    "scalePerCm": 0.0021,
+    "faceSkew": 0
+  },
+  "microphone": {
+    "dynamic": {
+      "type": 0,
+      "asset": "assets/mic_dynamic.png",
+      "width": 125,
+      "capsule": [
+        0.93,
+        0.29
+      ],
+      "mount": [
+        0.34,
+        0.62
+      ]
+    },
+    "ribbon": {
+      "type": 1,
+      "asset": "assets/mic_ribbon.png",
+      "height": 103,
+      "capsule": [
+        0.5,
+        0.25
+      ],
+      "mount": [
+        0.5,
+        0.89
+      ]
+    },
+    "condenser": {
+      "type": 2,
+      "asset": "condense.png",
+      "crop": [
+        458,
+        68,
+        288,
+        521
+      ],
+      "capsule": [
+        0.41,
+        0.16
+      ],
+      "mount": [
+        0.9,
+        0.69
+      ]
+    }
+  },
+  "stand": {
+    "baseAsset": "assets/stand_base.png",
+    "baseWidth": 218,
+    "baseAnchor": [
+      0.545,
+      0.55
+    ],
+    "socketY": 0.05,
+    "floorYAtMinimumDistance": 675,
+    "baseDepthPerCm": 1.48,
+    "boomOffsetX": 145,
+    "pivotOffsetY": 54
+  },
+  "notes": "Head-on optical composition only; visual face positions are approximate. No change to cabinet DSP or mic controls."
+}
