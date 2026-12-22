@@ -1,0 +1,31 @@
+{
+  "version": "0.5.4",
+  "architecture": "LSTM",
+  "config": {
+    "input_size": 1,
+    "hidden_size": 1,
+    "num_layers": 1
+  },
+  "weights": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+  ],
+  "sample_rate": 48000,
+  "metadata": {
+    "name": "SRV Studio diagnostic LSTM (not amp capture)"
+  }
+}
